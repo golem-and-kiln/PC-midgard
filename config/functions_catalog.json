@@ -1,0 +1,3464 @@
+{
+  "functions": [
+    {
+      "name": "Status_LoadDataFile",
+      "addr": "0x00401000",
+      "size": 96
+    },
+    {
+      "name": "Status_DrawHudLabels",
+      "addr": "0x00401060",
+      "size": 906
+    },
+    {
+      "name": "Combat_UpdateUiLayoutRects",
+      "addr": "0x004013EA",
+      "size": 547
+    },
+    {
+      "name": "Status_DrawColoredText",
+      "addr": "0x0040160D",
+      "size": 187
+    },
+    {
+      "name": "Combat_InitEncounterState",
+      "addr": "0x004016C8",
+      "size": 652
+    },
+    {
+      "name": "Combat_GetPlayerMaxHp",
+      "addr": "0x00401977",
+      "size": 67
+    },
+    {
+      "name": "Combat_ClearSlimeTransform",
+      "addr": "0x004019BA",
+      "size": 634
+    },
+    {
+      "name": "Combat_ProcessHitTarget",
+      "addr": "0x00401C34",
+      "size": 240
+    },
+    {
+      "name": "Combat_UpdateActiveBattle",
+      "addr": "0x00401D24",
+      "size": 6643
+    },
+    {
+      "name": "Combat_FindEvadeDirection",
+      "addr": "0x00403727",
+      "size": 244
+    },
+    {
+      "name": "Combat_CalcVectorDistance",
+      "addr": "0x0040381B",
+      "size": 68
+    },
+    {
+      "name": "Combat_HitSoundFollowMoveCallback",
+      "addr": "0x0040385F",
+      "size": 302
+    },
+    {
+      "name": "Combat_TriggerPlayerAttack",
+      "addr": "0x0040398D",
+      "size": 788
+    },
+    {
+      "name": "Combat_TriggerCounterAttack",
+      "addr": "0x00403CB1",
+      "size": 381
+    },
+    {
+      "name": "Combat_FindLineOfSightTarget",
+      "addr": "0x00403E3E",
+      "size": 662
+    },
+    {
+      "name": "Combat_ProcessDropsAndVictory",
+      "addr": "0x004040D4",
+      "size": 8077
+    },
+    {
+      "name": "CombatDrop_TrackSoundFollowCallback",
+      "addr": "0x00406257",
+      "size": 158
+    },
+    {
+      "name": "CombatDrop_NoOp",
+      "addr": "0x004062F5",
+      "size": 5
+    },
+    {
+      "name": "Player_CreateCompanionActor",
+      "addr": "0x004062FA",
+      "size": 856
+    },
+    {
+      "name": "Player_LoadAnmAssetCached",
+      "addr": "0x00406652",
+      "size": 668
+    },
+    {
+      "name": "Player_ReleaseAnmAssetCached",
+      "addr": "0x004068EE",
+      "size": 151
+    },
+    {
+      "name": "Player_LoadSfxCached",
+      "addr": "0x00406985",
+      "size": 437
+    },
+    {
+      "name": "Player_AnimLoadTextureCallback",
+      "addr": "0x00406B3A",
+      "size": 49
+    },
+    {
+      "name": "Player_ResolveBoneAnchors",
+      "addr": "0x00406B6B",
+      "size": 982
+    },
+    {
+      "name": "Player_SocketOffsetMoveCallback",
+      "addr": "0x00406F41",
+      "size": 80
+    },
+    {
+      "name": "Player_SocketOffsetDestroyCallback",
+      "addr": "0x00406F91",
+      "size": 61
+    },
+    {
+      "name": "Player_SocketFrameClearCallback",
+      "addr": "0x00406FCE",
+      "size": 46
+    },
+    {
+      "name": "Player_ApplyFrameTextureCallback",
+      "addr": "0x00406FFC",
+      "size": 305
+    },
+    {
+      "name": "Player_ReleaseActorParts",
+      "addr": "0x0040712D",
+      "size": 470
+    },
+    {
+      "name": "Player_ReleaseSfxCached",
+      "addr": "0x00407303",
+      "size": 175
+    },
+    {
+      "name": "Player_UpdateControlsAndActions",
+      "addr": "0x004073B2",
+      "size": 17
+    },
+    {
+      "name": "Player_CastEquippedMagic",
+      "addr": "0x004073C3",
+      "size": 4506
+    },
+    {
+      "name": "Player_HandleFieldMenuEvent",
+      "addr": "0x0040858D",
+      "size": 158
+    },
+    {
+      "name": "Player_ApplyClassStats",
+      "addr": "0x0040863B",
+      "size": 932
+    },
+    {
+      "name": "Player_InitNewCharacter",
+      "addr": "0x004089DF",
+      "size": 322
+    },
+    {
+      "name": "Player_FormatSaveStatusError",
+      "addr": "0x00408B21",
+      "size": 686
+    },
+    {
+      "name": "Player_ReloadBodyModel",
+      "addr": "0x00408DCF",
+      "size": 507
+    },
+    {
+      "name": "Player_LoadProfileDat",
+      "addr": "0x00408FCA",
+      "size": 206
+    },
+    {
+      "name": "Player_SaveProfileDat",
+      "addr": "0x00409098",
+      "size": 278
+    },
+    {
+      "name": "Player_AttachWeaponEffects",
+      "addr": "0x004091AE",
+      "size": 54
+    },
+    {
+      "name": "Player_AllocateNpcActor",
+      "addr": "0x004091E4",
+      "size": 183
+    },
+    {
+      "name": "D3drm_BppToDdbdFlag",
+      "addr": "0x004092A0",
+      "size": 98
+    },
+    {
+      "name": "D3drm_SetSceneBackgroundImageFile",
+      "addr": "0x00409342",
+      "size": 120
+    },
+    {
+      "name": "D3drm_WalkFrameHierarchy",
+      "addr": "0x004093BA",
+      "size": 420
+    },
+    {
+      "name": "D3drm_CreateFrame",
+      "addr": "0x0040955E",
+      "size": 105
+    },
+    {
+      "name": "D3drm_DetachAndReleaseFrame",
+      "addr": "0x004095C7",
+      "size": 153
+    },
+    {
+      "name": "D3drm_ResetCameraAndViewport",
+      "addr": "0x00409660",
+      "size": 302
+    },
+    {
+      "name": "D3drm_ReleaseCameraFrame",
+      "addr": "0x0040978E",
+      "size": 27
+    },
+    {
+      "name": "D3drm_AddFrameLight",
+      "addr": "0x004097A9",
+      "size": 145
+    },
+    {
+      "name": "D3drm_CreateAnimationSet",
+      "addr": "0x0040983A",
+      "size": 35
+    },
+    {
+      "name": "D3drm_CreateMaterialWhite",
+      "addr": "0x0040985D",
+      "size": 93
+    },
+    {
+      "name": "D3drm_CreateMeshBuilder",
+      "addr": "0x004098BA",
+      "size": 35
+    },
+    {
+      "name": "D3drm_CreateFace",
+      "addr": "0x004098DD",
+      "size": 35
+    },
+    {
+      "name": "D3drm_CreateUserVisual",
+      "addr": "0x00409900",
+      "size": 43
+    },
+    {
+      "name": "D3drm_CreateShadowVisual",
+      "addr": "0x0040992B",
+      "size": 67
+    },
+    {
+      "name": "D3drm_SetRenderQuality",
+      "addr": "0x0040996E",
+      "size": 47
+    },
+    {
+      "name": "D3drm_SetTextureQuality",
+      "addr": "0x0040999D",
+      "size": 47
+    },
+    {
+      "name": "D3drm_SetDitherEnable",
+      "addr": "0x004099CC",
+      "size": 47
+    },
+    {
+      "name": "D3drm_SetFramePosition",
+      "addr": "0x004099FB",
+      "size": 59
+    },
+    {
+      "name": "D3drm_GetFramePosition",
+      "addr": "0x00409A36",
+      "size": 48
+    },
+    {
+      "name": "D3drm_SetFrameOrientation",
+      "addr": "0x00409A66",
+      "size": 71
+    },
+    {
+      "name": "D3drm_GetFrameOrientation",
+      "addr": "0x00409AAD",
+      "size": 52
+    },
+    {
+      "name": "D3drm_SetFrameVelocity",
+      "addr": "0x00409AE1",
+      "size": 63
+    },
+    {
+      "name": "D3drm_GetFrameVelocity",
+      "addr": "0x00409B20",
+      "size": 52
+    },
+    {
+      "name": "D3drm_SetFrameRotation",
+      "addr": "0x00409B54",
+      "size": 63
+    },
+    {
+      "name": "D3drm_GetFrameRotation",
+      "addr": "0x00409B93",
+      "size": 52
+    },
+    {
+      "name": "D3drm_LookAtFrame",
+      "addr": "0x00409BC7",
+      "size": 53
+    },
+    {
+      "name": "D3drm_SetSceneLightRGB",
+      "addr": "0x00409BFC",
+      "size": 268
+    },
+    {
+      "name": "D3drm_LoadCachedTexture",
+      "addr": "0x00409D08",
+      "size": 635
+    },
+    {
+      "name": "D3drm_TextureDestroyCallback",
+      "addr": "0x00409F83",
+      "size": 320
+    },
+    {
+      "name": "D3drm_LoadFrameHierarchy",
+      "addr": "0x0040A0C3",
+      "size": 249
+    },
+    {
+      "name": "D3drm_LoadTextureCallback",
+      "addr": "0x0040A1BC",
+      "size": 167
+    },
+    {
+      "name": "D3drm_SetMeshBuilderPerspectiveCallback",
+      "addr": "0x0040A263",
+      "size": 80
+    },
+    {
+      "name": "D3drm_LoadMeshBuilderFile",
+      "addr": "0x0040A2B3",
+      "size": 303
+    },
+    {
+      "name": "D3drm_LoadAnimationSetFile",
+      "addr": "0x0040A3E2",
+      "size": 186
+    },
+    {
+      "name": "D3drm_SetSceneBackgroundRGB",
+      "addr": "0x0040A49C",
+      "size": 46
+    },
+    {
+      "name": "D3drm_SetSceneBackgroundColor",
+      "addr": "0x0040A4CA",
+      "size": 38
+    },
+    {
+      "name": "Render_RenderFrameAndPresent",
+      "addr": "0x0040A4F0",
+      "size": 293
+    },
+    {
+      "name": "Render_ForceUpdateViewportRect",
+      "addr": "0x0040A615",
+      "size": 300
+    },
+    {
+      "name": "Render_SwitchDisplayMode",
+      "addr": "0x0040A741",
+      "size": 431
+    },
+    {
+      "name": "Render_UpdateSupportedModeFlags",
+      "addr": "0x0040A8F0",
+      "size": 93
+    },
+    {
+      "name": "Render_ReleaseDeviceResources",
+      "addr": "0x0040A94D",
+      "size": 339
+    },
+    {
+      "name": "Render_EnterFullscreenMode",
+      "addr": "0x0040AAA0",
+      "size": 704
+    },
+    {
+      "name": "Render_CreatePrimaryAndBackBuffers",
+      "addr": "0x0040AD60",
+      "size": 562
+    },
+    {
+      "name": "Render_CreateZBufferSurface",
+      "addr": "0x0040AF92",
+      "size": 288
+    },
+    {
+      "name": "Render_CreateD3D2DeviceAndEnumFormats",
+      "addr": "0x0040B0B2",
+      "size": 184
+    },
+    {
+      "name": "Render_EnumTextureFormatsCallback",
+      "addr": "0x0040B16A",
+      "size": 253
+    },
+    {
+      "name": "Render_ValidateDeviceNoOp",
+      "addr": "0x0040B267",
+      "size": 10
+    },
+    {
+      "name": "Render_ConfigureD3DRMDeviceState",
+      "addr": "0x0040B271",
+      "size": 610
+    },
+    {
+      "name": "Render_AdjustWindowedBounds",
+      "addr": "0x0040B503",
+      "size": 684
+    },
+    {
+      "name": "Render_SwitchD3DDriver",
+      "addr": "0x0040B7AF",
+      "size": 249
+    },
+    {
+      "name": "Render_InitializeDirect3DRM",
+      "addr": "0x0040B8A8",
+      "size": 1767
+    },
+    {
+      "name": "Render_CreateDirectDrawPrimary",
+      "addr": "0x0040BF8F",
+      "size": 428
+    },
+    {
+      "name": "Render_EnumDisplayModesCallback",
+      "addr": "0x0040C13B",
+      "size": 98
+    },
+    {
+      "name": "Render_EnumD3DDevicesCallback",
+      "addr": "0x0040C19D",
+      "size": 320
+    },
+    {
+      "name": "Render_ShutdownDirect3DRM",
+      "addr": "0x0040C2DD",
+      "size": 316
+    },
+    {
+      "name": "Render_GetRefCountAndRelease",
+      "addr": "0x0040C420",
+      "size": 38
+    },
+    {
+      "name": "Gfx_ClearSurfaceRect",
+      "addr": "0x0040C446",
+      "size": 259
+    },
+    {
+      "name": "Gfx_ClearSurfaceDirectLock",
+      "addr": "0x0040C549",
+      "size": 86
+    },
+    {
+      "name": "Gfx_BltSurfaceRegion",
+      "addr": "0x0040C59F",
+      "size": 382
+    },
+    {
+      "name": "Gfx_ClipSurfaceBltRect",
+      "addr": "0x0040C71D",
+      "size": 290
+    },
+    {
+      "name": "Gfx_PresentHelperBackBuffer",
+      "addr": "0x0040C83F",
+      "size": 188
+    },
+    {
+      "name": "Gfx_FlipToGdiSurfaceIfFullscreen",
+      "addr": "0x0040C8FB",
+      "size": 57
+    },
+    {
+      "name": "Gfx_SetSurfaceSrcColorKey",
+      "addr": "0x0040C934",
+      "size": 46
+    },
+    {
+      "name": "Gfx_ConvertRgbToSurfaceColor",
+      "addr": "0x0040C962",
+      "size": 112
+    },
+    {
+      "name": "Gfx_CreateOffscreenSurface",
+      "addr": "0x0040C9D2",
+      "size": 98
+    },
+    {
+      "name": "Gfx_LoadBitmapResOrFile",
+      "addr": "0x0040CA34",
+      "size": 132
+    },
+    {
+      "name": "Gfx_CopyBitmapToSurface",
+      "addr": "0x0040CAB8",
+      "size": 397
+    },
+    {
+      "name": "Gfx_CreateSurfaceFromBitmap",
+      "addr": "0x0040CC45",
+      "size": 179
+    },
+    {
+      "name": "Gfx_SetHelperClipperWindow",
+      "addr": "0x0040CCF8",
+      "size": 63
+    },
+    {
+      "name": "Gfx_EnumHelperDisplayModes",
+      "addr": "0x0040CD37",
+      "size": 41
+    },
+    {
+      "name": "Gfx_AttachHelperToRenderCtx",
+      "addr": "0x0040CD60",
+      "size": 76
+    },
+    {
+      "name": "Render_CreateOffscreenSurface",
+      "addr": "0x0040CDAC",
+      "size": 733
+    },
+    {
+      "name": "Gfx_ReleaseHelperDirectDraw",
+      "addr": "0x0040D089",
+      "size": 47
+    },
+    {
+      "name": "Input_LookupHresultText",
+      "addr": "0x0040D0C0",
+      "size": 69
+    },
+    {
+      "name": "Input_FormatLogLine",
+      "addr": "0x0040D105",
+      "size": 52
+    },
+    {
+      "name": "Input_PollKeyboard",
+      "addr": "0x0040D140",
+      "size": 195
+    },
+    {
+      "name": "Input_PollAllJoysticks",
+      "addr": "0x0040D203",
+      "size": 272
+    },
+    {
+      "name": "Input_GetJoystickCount",
+      "addr": "0x0040D313",
+      "size": 73
+    },
+    {
+      "name": "Input_GetJoystickCaps",
+      "addr": "0x0040D35C",
+      "size": 61
+    },
+    {
+      "name": "Input_GetJoystickStatePtr",
+      "addr": "0x0040D399",
+      "size": 61
+    },
+    {
+      "name": "Input_SetJoystickAxisRange",
+      "addr": "0x0040D3D6",
+      "size": 158
+    },
+    {
+      "name": "Input_SetJoystickDeadzone",
+      "addr": "0x0040D474",
+      "size": 153
+    },
+    {
+      "name": "Input_AcquireAllDevices",
+      "addr": "0x0040D50D",
+      "size": 284
+    },
+    {
+      "name": "Input_InitializeDirectInput",
+      "addr": "0x0040D629",
+      "size": 718
+    },
+    {
+      "name": "Input_QueryJoystickCaps",
+      "addr": "0x0040D8F7",
+      "size": 580
+    },
+    {
+      "name": "Input_EnumEffectsNoOp",
+      "addr": "0x0040DB3B",
+      "size": 12
+    },
+    {
+      "name": "Input_FormatJoystickAxes",
+      "addr": "0x0040DB47",
+      "size": 495
+    },
+    {
+      "name": "Input_ShutdownDirectInput",
+      "addr": "0x0040DD36",
+      "size": 284
+    },
+    {
+      "name": "Input_IsEqualGuid",
+      "addr": "0x0040DE60",
+      "size": 28
+    },
+    {
+      "name": "Audio_GetBufferStatus",
+      "addr": "0x0040DE80",
+      "size": 27
+    },
+    {
+      "name": "Audio_PlaySoundBuffer",
+      "addr": "0x0040DE9B",
+      "size": 67
+    },
+    {
+      "name": "Audio_StartPollTimer",
+      "addr": "0x0040DEDE",
+      "size": 501
+    },
+    {
+      "name": "Audio_StopPollTimer",
+      "addr": "0x0040E0D3",
+      "size": 189
+    },
+    {
+      "name": "Audio_GetBufferPositions",
+      "addr": "0x0040E190",
+      "size": 64
+    },
+    {
+      "name": "Audio_CreateSoundBufferFromPcm",
+      "addr": "0x0040E1D0",
+      "size": 272
+    },
+    {
+      "name": "Audio_ReadWavHeaderAndPcm",
+      "addr": "0x0040E2E0",
+      "size": 318
+    },
+    {
+      "name": "Audio_LoadWavSoundBuffer",
+      "addr": "0x0040E41E",
+      "size": 202
+    },
+    {
+      "name": "Audio_DuplicateSoundBuffer",
+      "addr": "0x0040E4E8",
+      "size": 49
+    },
+    {
+      "name": "Audio_Query3DListener",
+      "addr": "0x0040E519",
+      "size": 48
+    },
+    {
+      "name": "Audio_Update3DBufferFromFrame",
+      "addr": "0x0040E549",
+      "size": 186
+    },
+    {
+      "name": "Audio_Update3DListenerFromFrame",
+      "addr": "0x0040E603",
+      "size": 148
+    },
+    {
+      "name": "Audio_InitializeDirectSound",
+      "addr": "0x0040E697",
+      "size": 684
+    },
+    {
+      "name": "Audio_CreateSoundDevice",
+      "addr": "0x0040E943",
+      "size": 134
+    },
+    {
+      "name": "Audio_ShutdownDirectSound",
+      "addr": "0x0040E9C9",
+      "size": 85
+    },
+    {
+      "name": "Ui_DrawShadowedGdiText",
+      "addr": "0x0040EA20",
+      "size": 1055
+    },
+    {
+      "name": "DungeonMesh_CellIndex",
+      "addr": "0x0040EE3F",
+      "size": 22
+    },
+    {
+      "name": "DungeonMesh_CanExpandRoomSide",
+      "addr": "0x0040EE55",
+      "size": 458
+    },
+    {
+      "name": "DungeonMesh_MeasureSideExpansion",
+      "addr": "0x0040F02F",
+      "size": 437
+    },
+    {
+      "name": "DungeonMesh_RotateDirection",
+      "addr": "0x0040F1F4",
+      "size": 47
+    },
+    {
+      "name": "DungeonMesh_CarveRoomCells",
+      "addr": "0x0040F223",
+      "size": 1541
+    },
+    {
+      "name": "DungeonMesh_PickExpandDirection",
+      "addr": "0x0040F828",
+      "size": 330
+    },
+    {
+      "name": "DungeonMesh_GenerateMazeRooms",
+      "addr": "0x0040F972",
+      "size": 2343
+    },
+    {
+      "name": "DungeonMesh_BuildFloorLayout",
+      "addr": "0x004102E9",
+      "size": 2864
+    },
+    {
+      "name": "DungeonMesh_FreeLayoutCells",
+      "addr": "0x00410E49",
+      "size": 77
+    },
+    {
+      "name": "DungeonMesh_BuildWallBlock",
+      "addr": "0x00410E96",
+      "size": 1928
+    },
+    {
+      "name": "DungeonMesh_SpawnGroundDrop",
+      "addr": "0x0041161E",
+      "size": 725
+    },
+    {
+      "name": "DungeonMesh_DropTextureCallback",
+      "addr": "0x004118F3",
+      "size": 131
+    },
+    {
+      "name": "DungeonMesh_FindNearestGroundDrop",
+      "addr": "0x00411976",
+      "size": 297
+    },
+    {
+      "name": "DungeonMesh_RemoveGroundDrop",
+      "addr": "0x00411A9F",
+      "size": 66
+    },
+    {
+      "name": "DungeonProps_PopulateRoomObjects",
+      "addr": "0x00411AE1",
+      "size": 1998
+    },
+    {
+      "name": "DungeonProps_AddFloorOrCeilingQuad",
+      "addr": "0x004122BF",
+      "size": 851
+    },
+    {
+      "name": "DungeonProps_PlanFloorMonsters",
+      "addr": "0x00412622",
+      "size": 1481
+    },
+    {
+      "name": "DungeonProps_CreateCachedActor",
+      "addr": "0x00412BEB",
+      "size": 51
+    },
+    {
+      "name": "DungeonProps_UpdateActiveRoomMonsters",
+      "addr": "0x00412C1E",
+      "size": 2186
+    },
+    {
+      "name": "DungeonProps_CountLivingMonsters",
+      "addr": "0x004134A8",
+      "size": 75
+    },
+    {
+      "name": "DungeonProps_SetMonsterTransform",
+      "addr": "0x004134F3",
+      "size": 494
+    },
+    {
+      "name": "DungeonProps_GetMonsterTransform",
+      "addr": "0x004136E1",
+      "size": 158
+    },
+    {
+      "name": "DungeonProps_LoadFloorMonstersAndLoot",
+      "addr": "0x0041377F",
+      "size": 2225
+    },
+    {
+      "name": "DungeonProps_SpawnBossEncounter",
+      "addr": "0x00414030",
+      "size": 595
+    },
+    {
+      "name": "Dungeon_ClearFloorProps",
+      "addr": "0x00414283",
+      "size": 869
+    },
+    {
+      "name": "Dungeon_LoadFloorModels",
+      "addr": "0x004145E8",
+      "size": 7817
+    },
+    {
+      "name": "DungeonLoad_FindRoomAtCell",
+      "addr": "0x004164D4",
+      "size": 176
+    },
+    {
+      "name": "Dungeon_FormatFloorDataPaths",
+      "addr": "0x00416584",
+      "size": 343
+    },
+    {
+      "name": "Dungeon_LoadIndexAndStructure",
+      "addr": "0x004166DB",
+      "size": 368
+    },
+    {
+      "name": "Dungeon_SetupFloorLighting",
+      "addr": "0x0041684B",
+      "size": 1368
+    },
+    {
+      "name": "DungeonLoad_RegisterDynamicCollider",
+      "addr": "0x00416DA3",
+      "size": 267
+    },
+    {
+      "name": "DungeonLoad_UpdateColliderFrame",
+      "addr": "0x00416EAE",
+      "size": 20
+    },
+    {
+      "name": "DungeonLoad_UnregisterDynamicCollider",
+      "addr": "0x00416EC2",
+      "size": 104
+    },
+    {
+      "name": "Dungeon_CheckWallCollision",
+      "addr": "0x00416F2A",
+      "size": 2235
+    },
+    {
+      "name": "Dungeon_SetupFloorFogAndLight",
+      "addr": "0x004177E5",
+      "size": 2483
+    },
+    {
+      "name": "Dungeon_LoadStage",
+      "addr": "0x004181B8",
+      "size": 2068
+    },
+    {
+      "name": "Dungeon_GetStageFloorIndex",
+      "addr": "0x00418A35",
+      "size": 131
+    },
+    {
+      "name": "Dungeon_ResolveCameraCollision",
+      "addr": "0x00418AB8",
+      "size": 132
+    },
+    {
+      "name": "Dungeon_SetupStageProps",
+      "addr": "0x00418B3C",
+      "size": 7810
+    },
+    {
+      "name": "DungeonStage_IsPropEnabled",
+      "addr": "0x0041A9BE",
+      "size": 26
+    },
+    {
+      "name": "DungeonStage_TestPointInPropBounds",
+      "addr": "0x0041A9D8",
+      "size": 2669
+    },
+    {
+      "name": "Dungeon_ClearStageActors",
+      "addr": "0x0041B445",
+      "size": 179
+    },
+    {
+      "name": "Dungeon_CleanupCachedFloorFiles",
+      "addr": "0x0041B4F8",
+      "size": 667
+    },
+    {
+      "name": "DungeonStage_BuildExeRelativePath",
+      "addr": "0x0041B793",
+      "size": 157
+    },
+    {
+      "name": "Dungeon_ResetStageProgress",
+      "addr": "0x0041B830",
+      "size": 230
+    },
+    {
+      "name": "Dungeon_FreeFloorData",
+      "addr": "0x0041B916",
+      "size": 49
+    },
+    {
+      "name": "Actor_LoadVillageState",
+      "addr": "0x0041B947",
+      "size": 1008
+    },
+    {
+      "name": "ActorAi_WriteAutomapQuadVerts",
+      "addr": "0x0041BD37",
+      "size": 2229
+    },
+    {
+      "name": "ActorAi_CalcAutomapAlpha",
+      "addr": "0x0041C5EC",
+      "size": 77
+    },
+    {
+      "name": "ActorAi_ProjectAutomapQuad",
+      "addr": "0x0041C639",
+      "size": 941
+    },
+    {
+      "name": "ActorAi_RebuildAutomapGeometry",
+      "addr": "0x0041C9E6",
+      "size": 4187
+    },
+    {
+      "name": "ActorAi_DrawAutomapMarker",
+      "addr": "0x0041DA41",
+      "size": 541
+    },
+    {
+      "name": "ActorAi_GetMapGridHeight",
+      "addr": "0x0041DC5E",
+      "size": 10
+    },
+    {
+      "name": "Actor_SubmitScreenQuadStrip",
+      "addr": "0x0041DC70",
+      "size": 41
+    },
+    {
+      "name": "ActorAi_RenderD3dPrimitives",
+      "addr": "0x0041DC99",
+      "size": 1831
+    },
+    {
+      "name": "ActorAi_CreateBlendMaterial",
+      "addr": "0x0041E3C0",
+      "size": 266
+    },
+    {
+      "name": "Actor_BlendColorChannels",
+      "addr": "0x0041E4CA",
+      "size": 335
+    },
+    {
+      "name": "Actor_SubmitParticleBillboard",
+      "addr": "0x0041E619",
+      "size": 1361
+    },
+    {
+      "name": "ActorAi_MeasureBillboardScreenRadius",
+      "addr": "0x0041EB6A",
+      "size": 141
+    },
+    {
+      "name": "ActorAi_CreateParticleBillboard",
+      "addr": "0x0041EBF7",
+      "size": 270
+    },
+    {
+      "name": "ActorAi_ParticleBillboardVisualCb",
+      "addr": "0x0041ED05",
+      "size": 40
+    },
+    {
+      "name": "ActorAi_ParticleBillboardDestroyCb",
+      "addr": "0x0041ED2D",
+      "size": 15
+    },
+    {
+      "name": "ActorAi_SpawnTrailRibbonSegment",
+      "addr": "0x0041ED3C",
+      "size": 577
+    },
+    {
+      "name": "ActorAi_TrailRibbonVisualCb",
+      "addr": "0x0041EF7D",
+      "size": 1914
+    },
+    {
+      "name": "ActorAi_TrailRibbonBoneDestroyCb",
+      "addr": "0x0041F6F7",
+      "size": 47
+    },
+    {
+      "name": "ActorAi_TrailRibbonFrameDestroyCb",
+      "addr": "0x0041F726",
+      "size": 60
+    },
+    {
+      "name": "Actor_SpawnParticleBurst",
+      "addr": "0x0041F762",
+      "size": 1960
+    },
+    {
+      "name": "SpellFx_ParticleBurstVisualCb",
+      "addr": "0x0041FF0A",
+      "size": 122
+    },
+    {
+      "name": "SpellFx_ParticleBurstMoveCb",
+      "addr": "0x0041FF84",
+      "size": 1240
+    },
+    {
+      "name": "SpellFx_ParticleBurstDestroyCb",
+      "addr": "0x0042045C",
+      "size": 15
+    },
+    {
+      "name": "SpellFx_CreateActorShadowVisual",
+      "addr": "0x0042046B",
+      "size": 225
+    },
+    {
+      "name": "SpellFx_ActorShadowVisualCb",
+      "addr": "0x0042054C",
+      "size": 254
+    },
+    {
+      "name": "SpellFx_RenderProjectedDisc",
+      "addr": "0x0042064A",
+      "size": 422
+    },
+    {
+      "name": "SpellFx_ActorShadowMoveCb",
+      "addr": "0x004207F0",
+      "size": 39
+    },
+    {
+      "name": "SpellFx_SpawnParticleEmitter",
+      "addr": "0x00420817",
+      "size": 1179
+    },
+    {
+      "name": "SpellFx_ParticleEmitterVisualCb",
+      "addr": "0x00420CB2",
+      "size": 92
+    },
+    {
+      "name": "SpellFx_ParticleEmitterMoveCb",
+      "addr": "0x00420D0E",
+      "size": 803
+    },
+    {
+      "name": "SpellFx_ParticleEmitterParentDestroyCb",
+      "addr": "0x00421031",
+      "size": 53
+    },
+    {
+      "name": "SpellFx_ParticleEmitterSelfDestroyCb",
+      "addr": "0x00421066",
+      "size": 69
+    },
+    {
+      "name": "SpellFx_AttachRibbonTrail",
+      "addr": "0x004210AB",
+      "size": 830
+    },
+    {
+      "name": "SpellFx_RibbonTrailVisualCb",
+      "addr": "0x004213E9",
+      "size": 1891
+    },
+    {
+      "name": "SpellFx_ClipBeamSegmentNearZ",
+      "addr": "0x00421B4C",
+      "size": 389
+    },
+    {
+      "name": "SpellFx_RibbonTrailMoveCb",
+      "addr": "0x00421CD1",
+      "size": 198
+    },
+    {
+      "name": "SpellFx_RibbonTrailDestroyCb",
+      "addr": "0x00421D97",
+      "size": 15
+    },
+    {
+      "name": "SpellFx_SpawnShockwaveRing",
+      "addr": "0x00421DA6",
+      "size": 757
+    },
+    {
+      "name": "SpellFx_ShockwaveRingVisualCb",
+      "addr": "0x0042209B",
+      "size": 1085
+    },
+    {
+      "name": "SpellFx_ShockwaveRingMoveCb",
+      "addr": "0x004224D8",
+      "size": 118
+    },
+    {
+      "name": "SpellFx_ShockwaveRingDestroyCb",
+      "addr": "0x0042254E",
+      "size": 15
+    },
+    {
+      "name": "SpellFx_SpawnBarrierAura",
+      "addr": "0x0042255D",
+      "size": 779
+    },
+    {
+      "name": "SpellFx_BarrierAuraVisualCb",
+      "addr": "0x00422868",
+      "size": 1526
+    },
+    {
+      "name": "SpellFx_BarrierAuraMoveCb",
+      "addr": "0x00422E5E",
+      "size": 712
+    },
+    {
+      "name": "SpellFx_BarrierAuraSelfDestroyCb",
+      "addr": "0x00423126",
+      "size": 69
+    },
+    {
+      "name": "SpellFx_BarrierAuraParentDestroyCb",
+      "addr": "0x0042316B",
+      "size": 53
+    },
+    {
+      "name": "SpellFx_SpawnOrUpdateProjectile",
+      "addr": "0x004231A0",
+      "size": 1213
+    },
+    {
+      "name": "SpellFx_ProjectileBurstVisualCb",
+      "addr": "0x0042365D",
+      "size": 122
+    },
+    {
+      "name": "SpellFx_ProjectileBurstMoveCb",
+      "addr": "0x004236D7",
+      "size": 746
+    },
+    {
+      "name": "SpellFx_ProjectileBurstDestroyCb",
+      "addr": "0x004239C1",
+      "size": 15
+    },
+    {
+      "name": "Fx_DrawGradientBar",
+      "addr": "0x004239D0",
+      "size": 629
+    },
+    {
+      "name": "SpellFx_SpawnRadialBurst",
+      "addr": "0x00423C45",
+      "size": 1331
+    },
+    {
+      "name": "SpellFx_RadialBurstParentMoveCb",
+      "addr": "0x00424178",
+      "size": 101
+    },
+    {
+      "name": "SpellFx_RadialBurstDestroyCb",
+      "addr": "0x004241DD",
+      "size": 15
+    },
+    {
+      "name": "SpellFx_SpawnRadialShard",
+      "addr": "0x004241EC",
+      "size": 717
+    },
+    {
+      "name": "SpellFx_RadialShardVisualCb",
+      "addr": "0x004244B9",
+      "size": 421
+    },
+    {
+      "name": "SpellFx_RadialShardMoveCb",
+      "addr": "0x0042465E",
+      "size": 70
+    },
+    {
+      "name": "SpellFx_CalcVec3Midpoint",
+      "addr": "0x004246A4",
+      "size": 77
+    },
+    {
+      "name": "SpellFx_AttachWeaponAura",
+      "addr": "0x004246F1",
+      "size": 537
+    },
+    {
+      "name": "SpellFx_WeaponAuraVisualCb",
+      "addr": "0x0042490A",
+      "size": 89
+    },
+    {
+      "name": "SpellFx_WeaponAuraMoveCb",
+      "addr": "0x00424963",
+      "size": 397
+    },
+    {
+      "name": "SpellFx_AttachSocketEffect",
+      "addr": "0x00424AF0",
+      "size": 656
+    },
+    {
+      "name": "SpellFx_SocketEffectVisualCb",
+      "addr": "0x00424D80",
+      "size": 96
+    },
+    {
+      "name": "SpellFx_SocketEffectMoveCb",
+      "addr": "0x00424DE0",
+      "size": 62
+    },
+    {
+      "name": "SpellFx_SocketEffectDestroyCb",
+      "addr": "0x00424E1E",
+      "size": 15
+    },
+    {
+      "name": "SpellFx_ShutdownSpriteTextures",
+      "addr": "0x00424E2D",
+      "size": 10
+    },
+    {
+      "name": "SpellFx_ReleaseSpriteTextureHolders",
+      "addr": "0x00424E37",
+      "size": 24
+    },
+    {
+      "name": "SpellFx_DrawSpriteQuad",
+      "addr": "0x00424E4F",
+      "size": 5748
+    },
+    {
+      "name": "NpcEvent_TransformWorldToScreen",
+      "addr": "0x004264EF",
+      "size": 138
+    },
+    {
+      "name": "NpcEvent_BuildSpriteVertex",
+      "addr": "0x00426579",
+      "size": 142
+    },
+    {
+      "name": "Npc_LoadPortraitSurface",
+      "addr": "0x00426607",
+      "size": 921
+    },
+    {
+      "name": "NpcEvent_BillboardMoveCallback",
+      "addr": "0x004269BA",
+      "size": 706
+    },
+    {
+      "name": "NpcEvent_BillboardParentDestroyCb",
+      "addr": "0x00426CA4",
+      "size": 71
+    },
+    {
+      "name": "NpcEvent_BillboardSelfDestroyCb",
+      "addr": "0x00426CEB",
+      "size": 121
+    },
+    {
+      "name": "NpcEvent_ClearQuadHelper",
+      "addr": "0x00426D70",
+      "size": 53
+    },
+    {
+      "name": "NpcEvent_RepeatCallback",
+      "addr": "0x00426DB0",
+      "size": 39
+    },
+    {
+      "name": "NpcEvent_GetD3dTextureHandle",
+      "addr": "0x00426DE0",
+      "size": 17
+    },
+    {
+      "name": "NpcEvent_UpdateBossMonsterAi",
+      "addr": "0x00426E00",
+      "size": 1899
+    },
+    {
+      "name": "NpcEvent_SelectMonsterAiAction",
+      "addr": "0x00427602",
+      "size": 912
+    },
+    {
+      "name": "Npc_UpdateDungeonMonsterAi",
+      "addr": "0x004279B8",
+      "size": 2427
+    },
+    {
+      "name": "Item_BuildDisplayName",
+      "addr": "0x00428690",
+      "size": 1032
+    },
+    {
+      "name": "Item_GenerateDrop",
+      "addr": "0x00428A98",
+      "size": 653
+    },
+    {
+      "name": "Item_ComputeEffectiveStats",
+      "addr": "0x00428D25",
+      "size": 433
+    },
+    {
+      "name": "Item_FindDefByName",
+      "addr": "0x00428ED6",
+      "size": 96
+    },
+    {
+      "name": "Item_GetDisplayLabel",
+      "addr": "0x00428F36",
+      "size": 125
+    },
+    {
+      "name": "Item_GiveToPlayer",
+      "addr": "0x00428FB3",
+      "size": 181
+    },
+    {
+      "name": "Item_ApplyConsumableEffect",
+      "addr": "0x00429068",
+      "size": 1547
+    },
+    {
+      "name": "Item_OpenUseItemMenu",
+      "addr": "0x00429673",
+      "size": 298
+    },
+    {
+      "name": "Item_CanEquipItem",
+      "addr": "0x0042979D",
+      "size": 243
+    },
+    {
+      "name": "Item_LoadItemDat",
+      "addr": "0x004298A0",
+      "size": 96
+    },
+    {
+      "name": "Item_AttachEquipmentVisual",
+      "addr": "0x00429900",
+      "size": 966
+    },
+    {
+      "name": "Item_WeaponFrameResetCallback",
+      "addr": "0x00429CC6",
+      "size": 70
+    },
+    {
+      "name": "Item_WeaponLoadTextureCallback",
+      "addr": "0x00429D0C",
+      "size": 41
+    },
+    {
+      "name": "Item_BindWeaponEdgeHiltFrameCallback",
+      "addr": "0x00429D35",
+      "size": 294
+    },
+    {
+      "name": "Item_BindShieldFrameCallback",
+      "addr": "0x00429E5B",
+      "size": 119
+    },
+    {
+      "name": "Item_DetachEquipmentVisual",
+      "addr": "0x00429ED2",
+      "size": 58
+    },
+    {
+      "name": "Item_HasWeaponEquipped",
+      "addr": "0x00429F0C",
+      "size": 111
+    },
+    {
+      "name": "Item_OpenInventoryMenu",
+      "addr": "0x00429F7B",
+      "size": 127
+    },
+    {
+      "name": "Equip_RenderInventoryMenu",
+      "addr": "0x00429FFA",
+      "size": 5720
+    },
+    {
+      "name": "Equip_HandleMainMenuEvent",
+      "addr": "0x0042B6B6",
+      "size": 1127
+    },
+    {
+      "name": "Equip_BuildItemTraitText",
+      "addr": "0x0042BB1D",
+      "size": 1323
+    },
+    {
+      "name": "Equip_HandleSlotSelectEvent",
+      "addr": "0x0042C058",
+      "size": 564
+    },
+    {
+      "name": "Shop_GenerateMerchantStock",
+      "addr": "0x0042C28C",
+      "size": 1172
+    },
+    {
+      "name": "Shop_OpenUseItemSelectMenu",
+      "addr": "0x0042C720",
+      "size": 832
+    },
+    {
+      "name": "Shop_RenderMerchantMenu",
+      "addr": "0x0042CA60",
+      "size": 3882
+    },
+    {
+      "name": "Shop_UseItemSelectEvent",
+      "addr": "0x0042D99A",
+      "size": 78
+    },
+    {
+      "name": "Shop_OpenDropItemSelectMenu",
+      "addr": "0x0042D9E8",
+      "size": 768
+    },
+    {
+      "name": "Shop_DropItemSelectEvent",
+      "addr": "0x0042DCE8",
+      "size": 252
+    },
+    {
+      "name": "Shop_DropConfirmEvent",
+      "addr": "0x0042DDE4",
+      "size": 198
+    },
+    {
+      "name": "Town_TryInteractWithMerchantNpc",
+      "addr": "0x0042DEAA",
+      "size": 446
+    },
+    {
+      "name": "Shop_OpenMerchantMainMenu",
+      "addr": "0x0042E068",
+      "size": 214
+    },
+    {
+      "name": "Shop_HandleBuySellMenu",
+      "addr": "0x0042E13E",
+      "size": 1608
+    },
+    {
+      "name": "Shop_SellItemListEvent",
+      "addr": "0x0042E7A6",
+      "size": 418
+    },
+    {
+      "name": "Shop_SellConfirmEvent",
+      "addr": "0x0042E948",
+      "size": 278
+    },
+    {
+      "name": "Shop_BuyItemListEvent",
+      "addr": "0x0042EA5E",
+      "size": 362
+    },
+    {
+      "name": "Shop_BuyConfirmEvent",
+      "addr": "0x0042EBC8",
+      "size": 215
+    },
+    {
+      "name": "Shop_IdentifyItemListEvent",
+      "addr": "0x0042EC9F",
+      "size": 441
+    },
+    {
+      "name": "Shop_IdentifyConfirmEvent",
+      "addr": "0x0042EE58",
+      "size": 235
+    },
+    {
+      "name": "Town_OpenClassChangePrompt",
+      "addr": "0x0042EF43",
+      "size": 236
+    },
+    {
+      "name": "Town_ClassChangeSelectEvent",
+      "addr": "0x0042F02F",
+      "size": 401
+    },
+    {
+      "name": "Town_ClassChangeConfirmEvent",
+      "addr": "0x0042F1C0",
+      "size": 443
+    },
+    {
+      "name": "Town_ApplyProfessionChange",
+      "addr": "0x0042F37B",
+      "size": 402
+    },
+    {
+      "name": "Town_LovePotionConfirmEvent",
+      "addr": "0x0042F50D",
+      "size": 116
+    },
+    {
+      "name": "Town_OpenDungeonEntryPrompt",
+      "addr": "0x0042F581",
+      "size": 340
+    },
+    {
+      "name": "Town_DungeonEntrySelectEvent",
+      "addr": "0x0042F6D5",
+      "size": 192
+    },
+    {
+      "name": "Hud_ReleaseBackdropSurface",
+      "addr": "0x0042F7A0",
+      "size": 240
+    },
+    {
+      "name": "Hud_ReloadBackdropSurfaceNamed",
+      "addr": "0x0042F890",
+      "size": 104
+    },
+    {
+      "name": "Hud_ReloadBackdropSurface",
+      "addr": "0x0042F8F8",
+      "size": 45
+    },
+    {
+      "name": "Hud_ShadowVisualCallback",
+      "addr": "0x0042F925",
+      "size": 79
+    },
+    {
+      "name": "Hud_DrawPanoramaBackdrop",
+      "addr": "0x0042F974",
+      "size": 602
+    },
+    {
+      "name": "Hud_ResetSceneSkyAndSprites",
+      "addr": "0x0042FBCE",
+      "size": 266
+    },
+    {
+      "name": "Hud_CreateFloorGridMesh",
+      "addr": "0x0042FCD8",
+      "size": 900
+    },
+    {
+      "name": "Hud_DestroyFloorGridVisualCallback",
+      "addr": "0x0043006C",
+      "size": 257
+    },
+    {
+      "name": "Hud_CreateQuadMeshVisual",
+      "addr": "0x0043016D",
+      "size": 962
+    },
+    {
+      "name": "Hud_CreateBillboardSprite",
+      "addr": "0x0043052F",
+      "size": 560
+    },
+    {
+      "name": "Hud_BillboardSpriteRenderCallback",
+      "addr": "0x0043075F",
+      "size": 225
+    },
+    {
+      "name": "Hud_DestroyBillboardSpriteCallback",
+      "addr": "0x00430840",
+      "size": 65
+    },
+    {
+      "name": "Hud_CreatePointLightOnFrame",
+      "addr": "0x00430881",
+      "size": 167
+    },
+    {
+      "name": "Hud_SpawnProjectileFx",
+      "addr": "0x00430930",
+      "size": 2447
+    },
+    {
+      "name": "Hud_ProjectileMoveCallback",
+      "addr": "0x004312BF",
+      "size": 74
+    },
+    {
+      "name": "Hud_ProjectileRenderCallback",
+      "addr": "0x00431309",
+      "size": 433
+    },
+    {
+      "name": "Hud_ProjectileTickCallback",
+      "addr": "0x004314BA",
+      "size": 2527
+    },
+    {
+      "name": "Hud_ProjectileTargetDestroyCallback",
+      "addr": "0x00431E99",
+      "size": 47
+    },
+    {
+      "name": "Hud_ProjectileDestroyCallback",
+      "addr": "0x00431EC8",
+      "size": 128
+    },
+    {
+      "name": "Hud_ProjectileImpactCallback",
+      "addr": "0x00431F48",
+      "size": 172
+    },
+    {
+      "name": "Hud_ProjectileCollisionMoveCallback",
+      "addr": "0x00431FF4",
+      "size": 157
+    },
+    {
+      "name": "Hud_CreateTrailBeamVisual",
+      "addr": "0x00432091",
+      "size": 330
+    },
+    {
+      "name": "Hud_TrailBeamMoveCallback",
+      "addr": "0x004321DB",
+      "size": 378
+    },
+    {
+      "name": "Hud_DestroyTrailBeamCallback",
+      "addr": "0x00432355",
+      "size": 24
+    },
+    {
+      "name": "Hud_ShowToastMessage",
+      "addr": "0x00432370",
+      "size": 730
+    },
+    {
+      "name": "App_ConsumeCheatCode",
+      "addr": "0x0043264A",
+      "size": 76
+    },
+    {
+      "name": "App_SetMovieProgress",
+      "addr": "0x00432696",
+      "size": 41
+    },
+    {
+      "name": "App_GetMovieProgress",
+      "addr": "0x004326BF",
+      "size": 11
+    },
+    {
+      "name": "App_StopMovieOverlay",
+      "addr": "0x004326CA",
+      "size": 37
+    },
+    {
+      "name": "App_StartMovieOverlay",
+      "addr": "0x004326EF",
+      "size": 102
+    },
+    {
+      "name": "App_UpdateMovieOverlay",
+      "addr": "0x00432755",
+      "size": 350
+    },
+    {
+      "name": "App_PreRenderBackdropAndMovie",
+      "addr": "0x004328B3",
+      "size": 92
+    },
+    {
+      "name": "App_QueueSfxPlayback",
+      "addr": "0x0043290F",
+      "size": 60
+    },
+    {
+      "name": "App_WinMain",
+      "addr": "0x0043294B",
+      "size": 3237
+    },
+    {
+      "name": "App_DrawDebugFpsOverlay",
+      "addr": "0x004335F0",
+      "size": 475
+    },
+    {
+      "name": "App_ApplyWindowModeStyle",
+      "addr": "0x004337CB",
+      "size": 105
+    },
+    {
+      "name": "App_CreateMainWindow",
+      "addr": "0x00433834",
+      "size": 503
+    },
+    {
+      "name": "App_MainWndProc",
+      "addr": "0x00433A2B",
+      "size": 1420
+    },
+    {
+      "name": "App_RecreateOffscreenWorkSurface",
+      "addr": "0x004340CA",
+      "size": 83
+    },
+    {
+      "name": "App_ApplyEaxEnvironment",
+      "addr": "0x0043411D",
+      "size": 298
+    },
+    {
+      "name": "App_UpdateAudioListener",
+      "addr": "0x004342D3",
+      "size": 733
+    },
+    {
+      "name": "App_OnRenderShutdownCallback",
+      "addr": "0x004345B0",
+      "size": 15
+    },
+    {
+      "name": "App_ScaleColorAlpha",
+      "addr": "0x004345C0",
+      "size": 231
+    },
+    {
+      "name": "GameUi_DrawShadedPanelRect",
+      "addr": "0x004346A7",
+      "size": 2528
+    },
+    {
+      "name": "GameMenu_Push",
+      "addr": "0x00435087",
+      "size": 417
+    },
+    {
+      "name": "GameMenu_UpdateAndDrawAll",
+      "addr": "0x00435228",
+      "size": 104
+    },
+    {
+      "name": "GameMenu_UpdateTop",
+      "addr": "0x00435290",
+      "size": 1843
+    },
+    {
+      "name": "GameMenu_DrawBox",
+      "addr": "0x004359C3",
+      "size": 1851
+    },
+    {
+      "name": "GameMenu_GetDepth",
+      "addr": "0x004360FE",
+      "size": 10
+    },
+    {
+      "name": "GameMenu_CloseAll",
+      "addr": "0x00436108",
+      "size": 149
+    },
+    {
+      "name": "GameMenu_OpenRenderOptions",
+      "addr": "0x0043619D",
+      "size": 127
+    },
+    {
+      "name": "GameMenu_RenderOptionsEvent",
+      "addr": "0x0043621C",
+      "size": 400
+    },
+    {
+      "name": "GameMenu_RenderOptionsDraw",
+      "addr": "0x004363BC",
+      "size": 1619
+    },
+    {
+      "name": "GameMenu_OpenQuitConfirm",
+      "addr": "0x00436A1F",
+      "size": 209
+    },
+    {
+      "name": "GameMenu_QuitConfirmEvent",
+      "addr": "0x00436AF0",
+      "size": 130
+    },
+    {
+      "name": "GameMenu_OpenRestoreMenu",
+      "addr": "0x00436B72",
+      "size": 163
+    },
+    {
+      "name": "GameMenu_RestoreWaitDraw",
+      "addr": "0x00436C15",
+      "size": 26
+    },
+    {
+      "name": "GameMenu_RestoreMenuEvent",
+      "addr": "0x00436C2F",
+      "size": 316
+    },
+    {
+      "name": "GameMenu_OpenTitleMenu",
+      "addr": "0x00436D6B",
+      "size": 174
+    },
+    {
+      "name": "GameMenu_TitleScreenRender",
+      "addr": "0x00436E19",
+      "size": 122
+    },
+    {
+      "name": "Title_MainMenuEvent",
+      "addr": "0x00436E93",
+      "size": 645
+    },
+    {
+      "name": "CharCreate_OpenProfessionMenu",
+      "addr": "0x00437128",
+      "size": 157
+    },
+    {
+      "name": "CharCreate_DrawProfessionMenu",
+      "addr": "0x004371C5",
+      "size": 496
+    },
+    {
+      "name": "CharCreate_OpenGenderMenu",
+      "addr": "0x004373B5",
+      "size": 162
+    },
+    {
+      "name": "CharCreate_DrawGenderMenu",
+      "addr": "0x00437457",
+      "size": 511
+    },
+    {
+      "name": "CharCreate_OpenNameEntryMenu",
+      "addr": "0x00437656",
+      "size": 179
+    },
+    {
+      "name": "CharCreate_NameEntryEvent",
+      "addr": "0x00437709",
+      "size": 232
+    },
+    {
+      "name": "CharCreate_DrawNameEntryMenu",
+      "addr": "0x004377F1",
+      "size": 520
+    },
+    {
+      "name": "Title_OpenOverwriteConfirmMenu",
+      "addr": "0x004379F9",
+      "size": 158
+    },
+    {
+      "name": "Title_OverwriteConfirmEvent",
+      "addr": "0x00437A97",
+      "size": 1095
+    },
+    {
+      "name": "Title_OpenLoadConfirmMenu",
+      "addr": "0x00437EDE",
+      "size": 177
+    },
+    {
+      "name": "Title_LoadConfirmEvent",
+      "addr": "0x00437F8F",
+      "size": 116
+    },
+    {
+      "name": "Title_CreditsMovieTickCallback",
+      "addr": "0x00438003",
+      "size": 210
+    },
+    {
+      "name": "Title_OpenCreditsSequence",
+      "addr": "0x004380D5",
+      "size": 124
+    },
+    {
+      "name": "Title_DrawCreditsRoll",
+      "addr": "0x00438151",
+      "size": 846
+    },
+    {
+      "name": "Title_DrawCopyrightScreen",
+      "addr": "0x0043849F",
+      "size": 668
+    },
+    {
+      "name": "Title_OpenNewGameSequence",
+      "addr": "0x0043873B",
+      "size": 129
+    },
+    {
+      "name": "Title_UpdateOpeningCutscene",
+      "addr": "0x004387BC",
+      "size": 1720
+    },
+    {
+      "name": "Title_OpeningCutsceneEvent",
+      "addr": "0x00438E9C",
+      "size": 159
+    },
+    {
+      "name": "Title_OpenGameOverSequence",
+      "addr": "0x00438F3B",
+      "size": 124
+    },
+    {
+      "name": "Title_UpdateGameOverSequence",
+      "addr": "0x00438FB7",
+      "size": 430
+    },
+    {
+      "name": "Title_GameOverEvent",
+      "addr": "0x00439179",
+      "size": 233
+    },
+    {
+      "name": "Title_OpenBossDialogSequence",
+      "addr": "0x00439262",
+      "size": 269
+    },
+    {
+      "name": "Title_BossDialogRenderStub",
+      "addr": "0x00439383",
+      "size": 30
+    },
+    {
+      "name": "Story_DialogSequenceEvent",
+      "addr": "0x004393A1",
+      "size": 564
+    },
+    {
+      "name": "Story_StartEndingCutscene",
+      "addr": "0x004395D5",
+      "size": 134
+    },
+    {
+      "name": "Story_CutsceneAllowSkipRender",
+      "addr": "0x0043965B",
+      "size": 10
+    },
+    {
+      "name": "Story_EndingCutsceneEvent",
+      "addr": "0x00439665",
+      "size": 559
+    },
+    {
+      "name": "Story_ApplyEndingCameraPreset",
+      "addr": "0x00439894",
+      "size": 346
+    },
+    {
+      "name": "Story_EndingMovieTick",
+      "addr": "0x004399EE",
+      "size": 2390
+    },
+    {
+      "name": "Story_StartGardenCutscene",
+      "addr": "0x0043A360",
+      "size": 191
+    },
+    {
+      "name": "Story_GardenRender",
+      "addr": "0x0043A41F",
+      "size": 24
+    },
+    {
+      "name": "Story_GardenCutsceneEvent",
+      "addr": "0x0043A437",
+      "size": 517
+    },
+    {
+      "name": "Story_GardenMovieTick",
+      "addr": "0x0043A63C",
+      "size": 1324
+    },
+    {
+      "name": "Story_ApplyGardenCameraPreset",
+      "addr": "0x0043AB68",
+      "size": 472
+    },
+    {
+      "name": "Story_StartPuppyCutscene",
+      "addr": "0x0043AD40",
+      "size": 129
+    },
+    {
+      "name": "Story_PuppyCutsceneRender",
+      "addr": "0x0043ADC1",
+      "size": 860
+    },
+    {
+      "name": "Story_PuppyCutsceneEvent",
+      "addr": "0x0043B135",
+      "size": 159
+    },
+    {
+      "name": "Story_StartTowerCutscene",
+      "addr": "0x0043B1D4",
+      "size": 129
+    },
+    {
+      "name": "Story_TowerCutsceneRender",
+      "addr": "0x0043B255",
+      "size": 822
+    },
+    {
+      "name": "Story_TowerCutsceneEvent",
+      "addr": "0x0043B58B",
+      "size": 149
+    },
+    {
+      "name": "Story_StartFinalBossIntro",
+      "addr": "0x0043B620",
+      "size": 124
+    },
+    {
+      "name": "Story_FinalBossIntroRender",
+      "addr": "0x0043B69C",
+      "size": 348
+    },
+    {
+      "name": "Story_FinalBossIntroEvent",
+      "addr": "0x0043B7F8",
+      "size": 165
+    },
+    {
+      "name": "Video_OpenAviStream",
+      "addr": "0x0043B8A0",
+      "size": 530
+    },
+    {
+      "name": "Video_DrawAviFrame",
+      "addr": "0x0043BAB2",
+      "size": 183
+    },
+    {
+      "name": "Video_CloseAviStream",
+      "addr": "0x0043BB69",
+      "size": 122
+    },
+    {
+      "name": "Audio_CdAudioWndProc",
+      "addr": "0x0043BBF0",
+      "size": 1288
+    },
+    {
+      "name": "Audio_SendMciCommand",
+      "addr": "0x0043C0F8",
+      "size": 69
+    },
+    {
+      "name": "Audio_QueryCdTrackLengths",
+      "addr": "0x0043C13D",
+      "size": 413
+    },
+    {
+      "name": "Audio_StopCdDevice",
+      "addr": "0x0043C2DA",
+      "size": 160
+    },
+    {
+      "name": "Audio_BgmThreadProc",
+      "addr": "0x0043C37A",
+      "size": 1074
+    },
+    {
+      "name": "Audio_BgmWindowProc",
+      "addr": "0x0043C7B1",
+      "size": 686
+    },
+    {
+      "name": "Audio_CreateBgmWindow",
+      "addr": "0x0043CA5F",
+      "size": 240
+    },
+    {
+      "name": "Audio_DestroyBgmWindow",
+      "addr": "0x0043CB4F",
+      "size": 98
+    },
+    {
+      "name": "Audio_PlayBgm",
+      "addr": "0x0043CBB1",
+      "size": 127
+    },
+    {
+      "name": "Audio_StopBgm",
+      "addr": "0x0043CC30",
+      "size": 37
+    },
+    {
+      "name": "Audio_SetBgmPause",
+      "addr": "0x0043CC55",
+      "size": 40
+    },
+    {
+      "name": "Audio_SetBgmVolume",
+      "addr": "0x0043CC7D",
+      "size": 40
+    },
+    {
+      "name": "Audio_FadeBgmVolumeNoOp",
+      "addr": "0x0043CCA5",
+      "size": 5
+    },
+    {
+      "name": "Audio_IsBgmFading",
+      "addr": "0x0043CCAA",
+      "size": 17
+    },
+    {
+      "name": "Audio_GetBgmElapsedMs",
+      "addr": "0x0043CCBB",
+      "size": 39
+    },
+    {
+      "name": "Audio_IsBgmReady",
+      "addr": "0x0043CCE2",
+      "size": 10
+    },
+    {
+      "name": "Audio_IsBgmPlaying",
+      "addr": "0x0043CCEC",
+      "size": 10
+    },
+    {
+      "name": "Audio_IsBgmLooping",
+      "addr": "0x0043CCF6",
+      "size": 10
+    },
+    {
+      "name": "Setup_WaitDialogProc",
+      "addr": "0x0043CD00",
+      "size": 537
+    },
+    {
+      "name": "Setup_MainSheetProc",
+      "addr": "0x0043CF19",
+      "size": 2482
+    },
+    {
+      "name": "Setup_PopulateDisplayModes",
+      "addr": "0x0043D8DB",
+      "size": 1080
+    },
+    {
+      "name": "Setup_EnumDisplayModeCallback",
+      "addr": "0x0043DD13",
+      "size": 138
+    },
+    {
+      "name": "Setup_MatchDisplayDeviceCallback",
+      "addr": "0x0043DD9D",
+      "size": 219
+    },
+    {
+      "name": "Setup_GraphicsTabProc",
+      "addr": "0x0043DE78",
+      "size": 848
+    },
+    {
+      "name": "Setup_RefreshGraphicsControls",
+      "addr": "0x0043E20B",
+      "size": 803
+    },
+    {
+      "name": "Setup_AudioTabProc",
+      "addr": "0x0043E52E",
+      "size": 3778
+    },
+    {
+      "name": "Setup_MatchSoundDeviceCallback",
+      "addr": "0x0043F461",
+      "size": 121
+    },
+    {
+      "name": "Setup_ApplyTestBufferEax",
+      "addr": "0x0043F4DA",
+      "size": 109
+    },
+    {
+      "name": "Setup_OpenPropertySheet",
+      "addr": "0x0043F547",
+      "size": 1079
+    },
+    {
+      "name": "Setup_CaptureJoyButtonProc",
+      "addr": "0x0043F9AD",
+      "size": 302
+    },
+    {
+      "name": "Setup_PopulateJoyButtons",
+      "addr": "0x0043FADB",
+      "size": 458
+    },
+    {
+      "name": "Setup_EnumJoyButtonCallback",
+      "addr": "0x0043FCA5",
+      "size": 86
+    },
+    {
+      "name": "Setup_SummaryTabProc",
+      "addr": "0x0043FCFB",
+      "size": 587
+    },
+    {
+      "name": "Setup_EnumDisplayDriverCallback",
+      "addr": "0x0043FF46",
+      "size": 531
+    },
+    {
+      "name": "Setup_EnumD3dDeviceCallback",
+      "addr": "0x00440159",
+      "size": 189
+    },
+    {
+      "name": "Setup_EnumSoundDriverCallback",
+      "addr": "0x00440216",
+      "size": 145
+    },
+    {
+      "name": "Setup_EnumJoystickDeviceCallback",
+      "addr": "0x004402A7",
+      "size": 329
+    },
+    {
+      "name": "Dib_ParseAlphaHeader",
+      "addr": "0x004403F0",
+      "size": 261
+    },
+    {
+      "name": "Dib_FindTextureFormat",
+      "addr": "0x004404F5",
+      "size": 163
+    },
+    {
+      "name": "Dib_LoadBitmapResource",
+      "addr": "0x00440598",
+      "size": 828
+    },
+    {
+      "name": "Dib_CreatePaletteFromBitmap",
+      "addr": "0x004408D4",
+      "size": 237
+    },
+    {
+      "name": "Dib_GetDirectDrawFromDevice",
+      "addr": "0x004409C1",
+      "size": 126
+    },
+    {
+      "name": "Dib_LoadAlphaBitmapResource",
+      "addr": "0x00440A3F",
+      "size": 1139
+    },
+    {
+      "name": "Dib_SetTextureColorKey",
+      "addr": "0x00440EB2",
+      "size": 69
+    },
+    {
+      "name": "Dib_CopyBitmapToHolder",
+      "addr": "0x00440EF7",
+      "size": 166
+    },
+    {
+      "name": "Dib_CopyBitmapToMipSurface",
+      "addr": "0x00440F9D",
+      "size": 158
+    },
+    {
+      "name": "Dib_UploadTextureHolder",
+      "addr": "0x0044103B",
+      "size": 188
+    },
+    {
+      "name": "Dib_ReleaseTextureHolder",
+      "addr": "0x004410F7",
+      "size": 128
+    },
+    {
+      "name": "Dib_CreateBillboardQuad",
+      "addr": "0x00441180",
+      "size": 1256
+    },
+    {
+      "name": "Dib_OrientBillboardToCamera",
+      "addr": "0x00441688",
+      "size": 117
+    },
+    {
+      "name": "Town_LoadSceneAndNpcs",
+      "addr": "0x004416FD",
+      "size": 4527
+    },
+    {
+      "name": "Town_LoadTextureCallback",
+      "addr": "0x004429A6",
+      "size": 113
+    },
+    {
+      "name": "Town_InitVillageScene",
+      "addr": "0x00442A17",
+      "size": 662
+    },
+    {
+      "name": "Town_UpdateInteriorAndCollision",
+      "addr": "0x00442CAD",
+      "size": 3750
+    },
+    {
+      "name": "Town_InteractWithInteriorNpc",
+      "addr": "0x00443B53",
+      "size": 2299
+    },
+    {
+      "name": "Town_CheckWorldBoundsCollision",
+      "addr": "0x0044444E",
+      "size": 398
+    },
+    {
+      "name": "Town_ClipCameraRayAgainstBuildings",
+      "addr": "0x004445DC",
+      "size": 1666
+    },
+    {
+      "name": "Town_CleanupScene",
+      "addr": "0x00444C5E",
+      "size": 660
+    },
+    {
+      "name": "Town_GetActiveBuildingZone",
+      "addr": "0x00444EF2",
+      "size": 49
+    },
+    {
+      "name": "Vfs_LoadPackedAsset",
+      "addr": "0x00444F30",
+      "size": 672
+    },
+    {
+      "name": "Vfs_ExtractPackedAsset",
+      "addr": "0x004451D0",
+      "size": 443
+    },
+    {
+      "name": "Vfs_WriteRawFile",
+      "addr": "0x0044538B",
+      "size": 115
+    },
+    {
+      "name": "Util_NextRandomRange",
+      "addr": "0x004453FE",
+      "size": 50
+    },
+    {
+      "name": "Config_ReadRegistryValue",
+      "addr": "0x00445430",
+      "size": 233
+    },
+    {
+      "name": "Config_ReadRegistryDword",
+      "addr": "0x00445519",
+      "size": 39
+    },
+    {
+      "name": "Config_WriteRegistryValue",
+      "addr": "0x00445540",
+      "size": 339
+    },
+    {
+      "name": "Config_WriteRegistryDword",
+      "addr": "0x00445693",
+      "size": 29
+    },
+    {
+      "name": "Gdi_CreateFontSized",
+      "addr": "0x004456B0",
+      "size": 23
+    },
+    {
+      "name": "Audio_FindMusicDrivePath",
+      "addr": "0x004456C7",
+      "size": 441
+    },
+    {
+      "name": "Audio_FormatBgmTrackPath",
+      "addr": "0x00445880",
+      "size": 86
+    },
+    {
+      "name": "Audio_PlayBgmTrackDefault",
+      "addr": "0x004458D6",
+      "size": 23
+    },
+    {
+      "name": "Vfs_FormatAssetPath",
+      "addr": "0x004458ED",
+      "size": 44
+    },
+    {
+      "name": "Vfs_BuildExeRelativePath",
+      "addr": "0x00445919",
+      "size": 157
+    },
+    {
+      "name": "DungeonMap_PointNearSegment2D",
+      "addr": "0x004459C0",
+      "size": 278
+    },
+    {
+      "name": "DungeonMap_CheckFrameCollision",
+      "addr": "0x00445AD6",
+      "size": 3176
+    },
+    {
+      "name": "DungeonMap_CheckDoorTileTrigger",
+      "addr": "0x004467D9",
+      "size": 418
+    },
+    {
+      "name": "DungeonMap_InitColliderBinding",
+      "addr": "0x0044697B",
+      "size": 89
+    },
+    {
+      "name": "DungeonMap_ClipMovementRay",
+      "addr": "0x004469D4",
+      "size": 1441
+    },
+    {
+      "name": "DungeonMap_BuildSectorGeometry",
+      "addr": "0x00446F75",
+      "size": 7936
+    },
+    {
+      "name": "Math_AppendBasename",
+      "addr": "0x00448E75",
+      "size": 131
+    },
+    {
+      "name": "Math_CheckBoxIntersection",
+      "addr": "0x00448EF8",
+      "size": 264
+    },
+    {
+      "name": "DungeonMap_SyncActiveSectorVisibility",
+      "addr": "0x00449000",
+      "size": 545
+    },
+    {
+      "name": "Math_PointInQuad2D",
+      "addr": "0x00449221",
+      "size": 263
+    },
+    {
+      "name": "crt_fpmath",
+      "addr": "0x0044A6C4",
+      "size": 23
+    },
+    {
+      "name": "crt_set_fp_handlers",
+      "addr": "0x0044A6DC",
+      "size": 56
+    },
+    {
+      "name": "crt_ftol",
+      "addr": "0x0044A714",
+      "size": 39
+    },
+    {
+      "name": "crt_memcpy",
+      "addr": "0x0044A740",
+      "size": 664
+    },
+    {
+      "name": "crt_alloca_probe",
+      "addr": "0x0044AA80",
+      "size": 47
+    },
+    {
+      "name": "crt_tan_disp",
+      "addr": "0x0044AAB0",
+      "size": 10
+    },
+    {
+      "name": "crt_abs",
+      "addr": "0x0044AAC4",
+      "size": 11
+    },
+    {
+      "name": "crt_memset",
+      "addr": "0x0044AAD0",
+      "size": 88
+    },
+    {
+      "name": "crt_strcmp",
+      "addr": "0x0044AB30",
+      "size": 129
+    },
+    {
+      "name": "crt_memcmp",
+      "addr": "0x0044ABC0",
+      "size": 172
+    },
+    {
+      "name": "crt_fclose",
+      "addr": "0x0044AC6C",
+      "size": 86
+    },
+    {
+      "name": "crt_fread",
+      "addr": "0x0044ACC2",
+      "size": 232
+    },
+    {
+      "name": "crt_fsopen",
+      "addr": "0x0044ADAA",
+      "size": 32
+    },
+    {
+      "name": "crt_fopen",
+      "addr": "0x0044ADCA",
+      "size": 19
+    },
+    {
+      "name": "crt_cfltcvt_init",
+      "addr": "0x0044ADE0",
+      "size": 20
+    },
+    {
+      "name": "crt_sqrt",
+      "addr": "0x0044ADF4",
+      "size": 9
+    },
+    {
+      "name": "crt_sqrt_impl",
+      "addr": "0x0044ADFD",
+      "size": 157
+    },
+    {
+      "name": "crt_strlen",
+      "addr": "0x0044AEA0",
+      "size": 123
+    },
+    {
+      "name": "crt_fwrite",
+      "addr": "0x0044AF1B",
+      "size": 266
+    },
+    {
+      "name": "crt_memmove",
+      "addr": "0x0044B030",
+      "size": 664
+    },
+    {
+      "name": "crt_sin_wrap",
+      "addr": "0x0044B370",
+      "size": 20
+    },
+    {
+      "name": "crt_sin",
+      "addr": "0x0044B384",
+      "size": 9
+    },
+    {
+      "name": "crt_sin_impl",
+      "addr": "0x0044B38D",
+      "size": 145
+    },
+    {
+      "name": "crt_cos_wrap",
+      "addr": "0x0044B420",
+      "size": 20
+    },
+    {
+      "name": "crt_cos",
+      "addr": "0x0044B434",
+      "size": 9
+    },
+    {
+      "name": "crt_cos_impl",
+      "addr": "0x0044B43D",
+      "size": 158
+    },
+    {
+      "name": "crt_strcpy",
+      "addr": "0x0044B4D0",
+      "size": 7
+    },
+    {
+      "name": "crt_strcat",
+      "addr": "0x0044B4E0",
+      "size": 224
+    },
+    {
+      "name": "crt_cinit",
+      "addr": "0x0044B5C0",
+      "size": 45
+    },
+    {
+      "name": "crt_exit_impl",
+      "addr": "0x0044B5ED",
+      "size": 17
+    },
+    {
+      "name": "crt_exit",
+      "addr": "0x0044B5FE",
+      "size": 17
+    },
+    {
+      "name": "crt_doexit",
+      "addr": "0x0044B60F",
+      "size": 153
+    },
+    {
+      "name": "crt_helper_4b6a8",
+      "addr": "0x0044B6A8",
+      "size": 26
+    },
+    {
+      "name": "crt_isprint",
+      "addr": "0x0044B6C2",
+      "size": 46
+    },
+    {
+      "name": "crt_iscntrl",
+      "addr": "0x0044B6F0",
+      "size": 40
+    },
+    {
+      "name": "crt_fseek",
+      "addr": "0x0044B718",
+      "size": 140
+    },
+    {
+      "name": "crt_atan2",
+      "addr": "0x0044B7A4",
+      "size": 181
+    },
+    {
+      "name": "crt_srand",
+      "addr": "0x0044B859",
+      "size": 10
+    },
+    {
+      "name": "crt_rand",
+      "addr": "0x0044B863",
+      "size": 30
+    },
+    {
+      "name": "crt_WinMainCRTStartup",
+      "addr": "0x0044B881",
+      "size": 235
+    },
+    {
+      "name": "crt_helper_4b977",
+      "addr": "0x0044B977",
+      "size": 34
+    },
+    {
+      "name": "crt_helper_4b99c",
+      "addr": "0x0044B99C",
+      "size": 35
+    },
+    {
+      "name": "crt_helper_4b9c0",
+      "addr": "0x0044B9C0",
+      "size": 18
+    },
+    {
+      "name": "crt_helper_4b9d2",
+      "addr": "0x0044B9D2",
+      "size": 62
+    },
+    {
+      "name": "crt_helper_4ba10",
+      "addr": "0x0044BA10",
+      "size": 41
+    },
+    {
+      "name": "crt_helper_4ba39",
+      "addr": "0x0044BA39",
+      "size": 90
+    },
+    {
+      "name": "crt_fassign",
+      "addr": "0x0044BAF9",
+      "size": 62
+    },
+    {
+      "name": "crt_helper_4bb37",
+      "addr": "0x0044BB37",
+      "size": 260
+    },
+    {
+      "name": "crt_helper_4bc3b",
+      "addr": "0x0044BC3B",
+      "size": 222
+    },
+    {
+      "name": "crt_helper_4bd19",
+      "addr": "0x0044BD19",
+      "size": 155
+    },
+    {
+      "name": "crt_helper_4bdb4",
+      "addr": "0x0044BDB4",
+      "size": 39
+    },
+    {
+      "name": "crt_helper_4bddb",
+      "addr": "0x0044BDDB",
+      "size": 35
+    },
+    {
+      "name": "crt_cfltcvt",
+      "addr": "0x0044BDFE",
+      "size": 81
+    },
+    {
+      "name": "crt_helper_4be4f",
+      "addr": "0x0044BE4F",
+      "size": 37
+    },
+    {
+      "name": "crt_helper_4beec",
+      "addr": "0x0044BEEC",
+      "size": 9
+    },
+    {
+      "name": "crt_cintrindisp2",
+      "addr": "0x0044BF30",
+      "size": 62
+    },
+    {
+      "name": "crt_cintrindisp1",
+      "addr": "0x0044BF6E",
+      "size": 54
+    },
+    {
+      "name": "crt_ctrandisp2",
+      "addr": "0x0044BFA4",
+      "size": 58
+    },
+    {
+      "name": "crt_helper_4bfde",
+      "addr": "0x0044BFDE",
+      "size": 7
+    },
+    {
+      "name": "crt_helper_4bfe5",
+      "addr": "0x0044BFE5",
+      "size": 304
+    },
+    {
+      "name": "crt_ctrandisp1",
+      "addr": "0x0044C115",
+      "size": 44
+    },
+    {
+      "name": "crt_fload",
+      "addr": "0x0044C141",
+      "size": 60
+    },
+    {
+      "name": "crt_helper_4c17d",
+      "addr": "0x0044C17D",
+      "size": 47
+    },
+    {
+      "name": "crt_helper_4c1ac",
+      "addr": "0x0044C1AC",
+      "size": 179
+    },
+    {
+      "name": "crt_freebuf",
+      "addr": "0x0044C25F",
+      "size": 43
+    },
+    {
+      "name": "crt_helper_4c28a",
+      "addr": "0x0044C28A",
+      "size": 59
+    },
+    {
+      "name": "crt_helper_4c2c5",
+      "addr": "0x0044C2C5",
+      "size": 92
+    },
+    {
+      "name": "crt_flsall",
+      "addr": "0x0044C32A",
+      "size": 109
+    },
+    {
+      "name": "crt_helper_4c397",
+      "addr": "0x0044C397",
+      "size": 217
+    },
+    {
+      "name": "crt_helper_4c470",
+      "addr": "0x0044C470",
+      "size": 502
+    },
+    {
+      "name": "crt_helper_4c666",
+      "addr": "0x0044C666",
+      "size": 368
+    },
+    {
+      "name": "crt_helper_4c7d6",
+      "addr": "0x0044C7D6",
+      "size": 120
+    },
+    {
+      "name": "crt_trandisp1",
+      "addr": "0x0044C850",
+      "size": 103
+    },
+    {
+      "name": "crt_trandisp2",
+      "addr": "0x0044C8B7",
+      "size": 140
+    },
+    {
+      "name": "crt_helper_4c956",
+      "addr": "0x0044C956",
+      "size": 5
+    },
+    {
+      "name": "crt_helper_4ca13",
+      "addr": "0x0044CA13",
+      "size": 7
+    },
+    {
+      "name": "crt_helper_4ca20",
+      "addr": "0x0044CA20",
+      "size": 23
+    },
+    {
+      "name": "crt_startOneArgErrorHandling",
+      "addr": "0x0044CA37",
+      "size": 60
+    },
+    {
+      "name": "crt_helper_4ca95",
+      "addr": "0x0044CA95",
+      "size": 23
+    },
+    {
+      "name": "crt_helper_4caac",
+      "addr": "0x0044CAAC",
+      "size": 25
+    },
+    {
+      "name": "crt_fload_withFB",
+      "addr": "0x0044CAC5",
+      "size": 67
+    },
+    {
+      "name": "crt_helper_4cb08",
+      "addr": "0x0044CB08",
+      "size": 22
+    },
+    {
+      "name": "crt_math_exit",
+      "addr": "0x0044CB2B",
+      "size": 42
+    },
+    {
+      "name": "crt_helper_4cc0c",
+      "addr": "0x0044CC0C",
+      "size": 277
+    },
+    {
+      "name": "crt_helper_4cd21",
+      "addr": "0x0044CD21",
+      "size": 429
+    },
+    {
+      "name": "crt_helper_4cece",
+      "addr": "0x0044CECE",
+      "size": 117
+    },
+    {
+      "name": "crt_helper_4cf43",
+      "addr": "0x0044CF43",
+      "size": 154
+    },
+    {
+      "name": "crt_helper_4cfdd",
+      "addr": "0x0044CFDD",
+      "size": 344
+    },
+    {
+      "name": "crt_helper_4d135",
+      "addr": "0x0044D135",
+      "size": 83
+    },
+    {
+      "name": "crt_helper_4d188",
+      "addr": "0x0044D188",
+      "size": 152
+    },
+    {
+      "name": "crt_helper_4d220",
+      "addr": "0x0044D220",
+      "size": 691
+    },
+    {
+      "name": "crt_helper_4d4d3",
+      "addr": "0x0044D4D3",
+      "size": 535
+    },
+    {
+      "name": "crt_helper_4d6ea",
+      "addr": "0x0044D6EA",
+      "size": 136
+    },
+    {
+      "name": "crt_helper_4d772",
+      "addr": "0x0044D772",
+      "size": 38
+    },
+    {
+      "name": "crt_helper_4d798",
+      "addr": "0x0044D798",
+      "size": 37
+    },
+    {
+      "name": "crt_helper_4d7bd",
+      "addr": "0x0044D7BD",
+      "size": 45
+    },
+    {
+      "name": "crt_helper_4d7ea",
+      "addr": "0x0044D7EA",
+      "size": 41
+    },
+    {
+      "name": "crt_helper_4d813",
+      "addr": "0x0044D813",
+      "size": 90
+    },
+    {
+      "name": "crt_helper_4d86d",
+      "addr": "0x0044D86D",
+      "size": 193
+    },
+    {
+      "name": "crt_helper_4d92e",
+      "addr": "0x0044D92E",
+      "size": 14
+    },
+    {
+      "name": "crt_helper_4d93c",
+      "addr": "0x0044D93C",
+      "size": 15
+    },
+    {
+      "name": "crt_helper_4d94b",
+      "addr": "0x0044D94B",
+      "size": 35
+    },
+    {
+      "name": "crt_helper_4d96e",
+      "addr": "0x0044D96E",
+      "size": 86
+    },
+    {
+      "name": "crt_helper_4d9c4",
+      "addr": "0x0044D9C4",
+      "size": 321
+    },
+    {
+      "name": "crt_helper_4db05",
+      "addr": "0x0044DB05",
+      "size": 67
+    },
+    {
+      "name": "crt_helper_4db48",
+      "addr": "0x0044DB48",
+      "size": 88
+    },
+    {
+      "name": "crt_helper_4dba0",
+      "addr": "0x0044DBA0",
+      "size": 185
+    },
+    {
+      "name": "crt_helper_4dc59",
+      "addr": "0x0044DC59",
+      "size": 153
+    },
+    {
+      "name": "crt_helper_4dcf2",
+      "addr": "0x0044DCF2",
+      "size": 436
+    },
+    {
+      "name": "crt_helper_4dea6",
+      "addr": "0x0044DEA6",
+      "size": 306
+    },
+    {
+      "name": "crt_helper_4dfd8",
+      "addr": "0x0044DFD8",
+      "size": 427
+    },
+    {
+      "name": "crt_helper_4e183",
+      "addr": "0x0044E183",
+      "size": 60
+    },
+    {
+      "name": "crt_global_unwind2",
+      "addr": "0x0044E1C0",
+      "size": 32
+    },
+    {
+      "name": "crt_local_unwind2",
+      "addr": "0x0044E202",
+      "size": 104
+    },
+    {
+      "name": "crt_helper_4e296",
+      "addr": "0x0044E296",
+      "size": 24
+    },
+    {
+      "name": "crt_helper_4e375",
+      "addr": "0x0044E375",
+      "size": 27
+    },
+    {
+      "name": "crt_helper_4e390",
+      "addr": "0x0044E390",
+      "size": 57
+    },
+    {
+      "name": "crt_helper_4e3c9",
+      "addr": "0x0044E3C9",
+      "size": 339
+    },
+    {
+      "name": "crt_helper_4e51c",
+      "addr": "0x0044E51C",
+      "size": 53
+    },
+    {
+      "name": "crt_helper_4e551",
+      "addr": "0x0044E551",
+      "size": 22
+    },
+    {
+      "name": "crt_helper_4e567",
+      "addr": "0x0044E567",
+      "size": 146
+    },
+    {
+      "name": "crt_helper_4e5f9",
+      "addr": "0x0044E5F9",
+      "size": 137
+    },
+    {
+      "name": "crt_helper_4e682",
+      "addr": "0x0044E682",
+      "size": 203
+    },
+    {
+      "name": "crt_helper_4e74d",
+      "addr": "0x0044E74D",
+      "size": 73
+    },
+    {
+      "name": "crt_helper_4e796",
+      "addr": "0x0044E796",
+      "size": 86
+    },
+    {
+      "name": "crt_helper_4e7ec",
+      "addr": "0x0044E7EC",
+      "size": 140
+    },
+    {
+      "name": "crt_helper_4e878",
+      "addr": "0x0044E878",
+      "size": 27
+    },
+    {
+      "name": "crt_helper_4e893",
+      "addr": "0x0044E893",
+      "size": 12
+    },
+    {
+      "name": "crt_helper_4e89f",
+      "addr": "0x0044E89F",
+      "size": 27
+    },
+    {
+      "name": "crt_helper_4e8ba",
+      "addr": "0x0044E8BA",
+      "size": 141
+    },
+    {
+      "name": "crt_helper_4e947",
+      "addr": "0x0044E947",
+      "size": 364
+    },
+    {
+      "name": "crt_helper_4eab3",
+      "addr": "0x0044EAB3",
+      "size": 22
+    },
+    {
+      "name": "crt_helper_4eac9",
+      "addr": "0x0044EAC9",
+      "size": 22
+    },
+    {
+      "name": "crt_helper_4eadf",
+      "addr": "0x0044EADF",
+      "size": 45
+    },
+    {
+      "name": "crt_helper_4eb0c",
+      "addr": "0x0044EB0C",
+      "size": 45
+    },
+    {
+      "name": "crt_helper_4eb39",
+      "addr": "0x0044EB39",
+      "size": 119
+    },
+    {
+      "name": "crt_helper_4ebb0",
+      "addr": "0x0044EBB0",
+      "size": 100
+    },
+    {
+      "name": "crt_helper_4ec14",
+      "addr": "0x0044EC14",
+      "size": 182
+    },
+    {
+      "name": "crt_helper_4ecd3",
+      "addr": "0x0044ECD3",
+      "size": 208
+    },
+    {
+      "name": "crt_helper_4eda3",
+      "addr": "0x0044EDA3",
+      "size": 62
+    },
+    {
+      "name": "crt_helper_4ede1",
+      "addr": "0x0044EDE1",
+      "size": 43
+    },
+    {
+      "name": "crt_helper_4ee0c",
+      "addr": "0x0044EE0C",
+      "size": 811
+    },
+    {
+      "name": "crt_helper_4f137",
+      "addr": "0x0044F137",
+      "size": 777
+    },
+    {
+      "name": "crt_helper_4f440",
+      "addr": "0x0044F440",
+      "size": 177
+    },
+    {
+      "name": "crt_helper_4f4f1",
+      "addr": "0x0044F4F1",
+      "size": 251
+    },
+    {
+      "name": "crt_helper_4f5ec",
+      "addr": "0x0044F5EC",
+      "size": 103
+    },
+    {
+      "name": "crt_helper_4f653",
+      "addr": "0x0044F653",
+      "size": 149
+    },
+    {
+      "name": "crt_helper_4f6e8",
+      "addr": "0x0044F6E8",
+      "size": 119
+    },
+    {
+      "name": "crt_helper_4f75f",
+      "addr": "0x0044F75F",
+      "size": 122
+    },
+    {
+      "name": "crt_helper_4f7d9",
+      "addr": "0x0044F7D9",
+      "size": 61
+    },
+    {
+      "name": "crt_helper_4f816",
+      "addr": "0x0044F816",
+      "size": 87
+    },
+    {
+      "name": "crt_helper_4f926",
+      "addr": "0x0044F926",
+      "size": 68
+    },
+    {
+      "name": "crt_helper_4f96a",
+      "addr": "0x0044F96A",
+      "size": 697
+    },
+    {
+      "name": "crt_malloc",
+      "addr": "0x0044FC23",
+      "size": 18
+    },
+    {
+      "name": "crt_nh_malloc",
+      "addr": "0x0044FC35",
+      "size": 44
+    },
+    {
+      "name": "crt_helper_4fc61",
+      "addr": "0x0044FC61",
+      "size": 54
+    },
+    {
+      "name": "crt_helper_4fc97",
+      "addr": "0x0044FC97",
+      "size": 38
+    },
+    {
+      "name": "crt_helper_4fcbd",
+      "addr": "0x0044FCBD",
+      "size": 318
+    },
+    {
+      "name": "crt_helper_4fe06",
+      "addr": "0x0044FE06",
+      "size": 3
+    },
+    {
+      "name": "crt_helper_4fe09",
+      "addr": "0x0044FE09",
+      "size": 17
+    },
+    {
+      "name": "crt_helper_4fe1a",
+      "addr": "0x0044FE1A",
+      "size": 49
+    },
+    {
+      "name": "crt_helper_4fe4b",
+      "addr": "0x0044FE4B",
+      "size": 409
+    },
+    {
+      "name": "crt_helper_4ffe4",
+      "addr": "0x0044FFE4",
+      "size": 74
+    },
+    {
+      "name": "crt_helper_5002e",
+      "addr": "0x0045002E",
+      "size": 51
+    },
+    {
+      "name": "crt_helper_50061",
+      "addr": "0x00450061",
+      "size": 41
+    },
+    {
+      "name": "crt_helper_5008a",
+      "addr": "0x0045008A",
+      "size": 389
+    },
+    {
+      "name": "crt_helper_5020f",
+      "addr": "0x0045020F",
+      "size": 28
+    },
+    {
+      "name": "crt_helper_5022b",
+      "addr": "0x0045022B",
+      "size": 137
+    },
+    {
+      "name": "crt_strncpy",
+      "addr": "0x004502C0",
+      "size": 254
+    },
+    {
+      "name": "crt_helper_503be",
+      "addr": "0x004503BE",
+      "size": 511
+    },
+    {
+      "name": "crt_helper_505e2",
+      "addr": "0x004505E2",
+      "size": 43
+    },
+    {
+      "name": "crt_helper_5060d",
+      "addr": "0x0045060D",
+      "size": 33
+    },
+    {
+      "name": "crt_add_12",
+      "addr": "0x0045062E",
+      "size": 94
+    },
+    {
+      "name": "crt_helper_5068c",
+      "addr": "0x0045068C",
+      "size": 46
+    },
+    {
+      "name": "crt_helper_506ba",
+      "addr": "0x004506BA",
+      "size": 45
+    },
+    {
+      "name": "crt_helper_506e7",
+      "addr": "0x004506E7",
+      "size": 199
+    },
+    {
+      "name": "crt_helper_507ae",
+      "addr": "0x004507AE",
+      "size": 1185
+    },
+    {
+      "name": "crt_helper_50c7f",
+      "addr": "0x00450C7F",
+      "size": 659
+    },
+    {
+      "name": "crt_helper_50fe7",
+      "addr": "0x00450FE7",
+      "size": 326
+    },
+    {
+      "name": "crt_helper_5112d",
+      "addr": "0x0045112D",
+      "size": 27
+    },
+    {
+      "name": "crt_helper_51148",
+      "addr": "0x00451148",
+      "size": 544
+    },
+    {
+      "name": "crt_helper_51368",
+      "addr": "0x00451368",
+      "size": 124
+    },
+    {
+      "name": "crt_helper_513e4",
+      "addr": "0x004513E4",
+      "size": 118
+    },
+    {
+      "name": "crt_strnicmp",
+      "addr": "0x00451470",
+      "size": 173
+    }
+  ]
+}

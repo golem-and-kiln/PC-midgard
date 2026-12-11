@@ -1,0 +1,3122 @@
+{
+  "units": {
+    "src/game/combat/status_table.c": [
+      {
+        "name": "Status_LoadDataFile",
+        "addr": "0x00401000",
+        "size": 96,
+        "header": "combat/status_table.h"
+      },
+      {
+        "name": "Status_DrawHudLabels",
+        "addr": "0x00401060",
+        "size": 906,
+        "header": "combat/status_table.h"
+      },
+      {
+        "name": "Combat_UpdateUiLayoutRects",
+        "addr": "0x004013EA",
+        "size": 547,
+        "header": "combat/status_table.h"
+      },
+      {
+        "name": "Status_DrawColoredText",
+        "addr": "0x0040160D",
+        "size": 187,
+        "header": "combat/status_table.h"
+      }
+    ],
+    "src/game/combat/combat_core.c": [
+      {
+        "name": "Combat_InitEncounterState",
+        "addr": "0x004016C8",
+        "size": 652,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_GetPlayerMaxHp",
+        "addr": "0x00401977",
+        "size": 67,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_ClearSlimeTransform",
+        "addr": "0x004019BA",
+        "size": 634,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_ProcessHitTarget",
+        "addr": "0x00401C34",
+        "size": 240,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_UpdateActiveBattle",
+        "addr": "0x00401D24",
+        "size": 6643,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_FindEvadeDirection",
+        "addr": "0x00403727",
+        "size": 244,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_CalcVectorDistance",
+        "addr": "0x0040381B",
+        "size": 68,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_HitSoundFollowMoveCallback",
+        "addr": "0x0040385F",
+        "size": 302,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_TriggerPlayerAttack",
+        "addr": "0x0040398D",
+        "size": 788,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_TriggerCounterAttack",
+        "addr": "0x00403CB1",
+        "size": 381,
+        "header": "combat/combat_core.h"
+      },
+      {
+        "name": "Combat_FindLineOfSightTarget",
+        "addr": "0x00403E3E",
+        "size": 662,
+        "header": "combat/combat_core.h"
+      }
+    ],
+    "src/game/combat/combat_drops.c": [
+      {
+        "name": "Combat_ProcessDropsAndVictory",
+        "addr": "0x004040D4",
+        "size": 8077,
+        "header": "combat/combat_drops.h"
+      },
+      {
+        "name": "CombatDrop_TrackSoundFollowCallback",
+        "addr": "0x00406257",
+        "size": 158,
+        "header": "combat/combat_drops.h"
+      },
+      {
+        "name": "CombatDrop_NoOp",
+        "addr": "0x004062F5",
+        "size": 5,
+        "header": "combat/combat_drops.h"
+      }
+    ],
+    "src/game/player/player_anim.c": [
+      {
+        "name": "Player_CreateCompanionActor",
+        "addr": "0x004062FA",
+        "size": 856,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_LoadAnmAssetCached",
+        "addr": "0x00406652",
+        "size": 668,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_ReleaseAnmAssetCached",
+        "addr": "0x004068EE",
+        "size": 151,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_LoadSfxCached",
+        "addr": "0x00406985",
+        "size": 437,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_AnimLoadTextureCallback",
+        "addr": "0x00406B3A",
+        "size": 49,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_ResolveBoneAnchors",
+        "addr": "0x00406B6B",
+        "size": 982,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_SocketOffsetMoveCallback",
+        "addr": "0x00406F41",
+        "size": 80,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_SocketOffsetDestroyCallback",
+        "addr": "0x00406F91",
+        "size": 61,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_SocketFrameClearCallback",
+        "addr": "0x00406FCE",
+        "size": 46,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_ApplyFrameTextureCallback",
+        "addr": "0x00406FFC",
+        "size": 305,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_ReleaseActorParts",
+        "addr": "0x0040712D",
+        "size": 470,
+        "header": "player/player_anim.h"
+      },
+      {
+        "name": "Player_ReleaseSfxCached",
+        "addr": "0x00407303",
+        "size": 175,
+        "header": "player/player_anim.h"
+      }
+    ],
+    "src/game/player/player_magic.c": [
+      {
+        "name": "Player_UpdateControlsAndActions",
+        "addr": "0x004073B2",
+        "size": 17,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_CastEquippedMagic",
+        "addr": "0x004073C3",
+        "size": 4506,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_HandleFieldMenuEvent",
+        "addr": "0x0040858D",
+        "size": 158,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_ApplyClassStats",
+        "addr": "0x0040863B",
+        "size": 932,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_InitNewCharacter",
+        "addr": "0x004089DF",
+        "size": 322,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_FormatSaveStatusError",
+        "addr": "0x00408B21",
+        "size": 686,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_ReloadBodyModel",
+        "addr": "0x00408DCF",
+        "size": 507,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_LoadProfileDat",
+        "addr": "0x00408FCA",
+        "size": 206,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_SaveProfileDat",
+        "addr": "0x00409098",
+        "size": 278,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_AttachWeaponEffects",
+        "addr": "0x004091AE",
+        "size": 54,
+        "header": "player/player_magic.h"
+      },
+      {
+        "name": "Player_AllocateNpcActor",
+        "addr": "0x004091E4",
+        "size": 183,
+        "header": "player/player_magic.h"
+      }
+    ],
+    "src/game/render/d3drm_scene.c": [
+      {
+        "name": "D3drm_BppToDdbdFlag",
+        "addr": "0x004092A0",
+        "size": 98,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetSceneBackgroundImageFile",
+        "addr": "0x00409342",
+        "size": 120,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_WalkFrameHierarchy",
+        "addr": "0x004093BA",
+        "size": 420,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateFrame",
+        "addr": "0x0040955E",
+        "size": 105,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_DetachAndReleaseFrame",
+        "addr": "0x004095C7",
+        "size": 153,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_ResetCameraAndViewport",
+        "addr": "0x00409660",
+        "size": 302,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_ReleaseCameraFrame",
+        "addr": "0x0040978E",
+        "size": 27,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_AddFrameLight",
+        "addr": "0x004097A9",
+        "size": 145,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateAnimationSet",
+        "addr": "0x0040983A",
+        "size": 35,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateMaterialWhite",
+        "addr": "0x0040985D",
+        "size": 93,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateMeshBuilder",
+        "addr": "0x004098BA",
+        "size": 35,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateFace",
+        "addr": "0x004098DD",
+        "size": 35,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateUserVisual",
+        "addr": "0x00409900",
+        "size": 43,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_CreateShadowVisual",
+        "addr": "0x0040992B",
+        "size": 67,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetRenderQuality",
+        "addr": "0x0040996E",
+        "size": 47,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetTextureQuality",
+        "addr": "0x0040999D",
+        "size": 47,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetDitherEnable",
+        "addr": "0x004099CC",
+        "size": 47,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetFramePosition",
+        "addr": "0x004099FB",
+        "size": 59,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_GetFramePosition",
+        "addr": "0x00409A36",
+        "size": 48,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetFrameOrientation",
+        "addr": "0x00409A66",
+        "size": 71,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_GetFrameOrientation",
+        "addr": "0x00409AAD",
+        "size": 52,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetFrameVelocity",
+        "addr": "0x00409AE1",
+        "size": 63,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_GetFrameVelocity",
+        "addr": "0x00409B20",
+        "size": 52,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetFrameRotation",
+        "addr": "0x00409B54",
+        "size": 63,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_GetFrameRotation",
+        "addr": "0x00409B93",
+        "size": 52,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_LookAtFrame",
+        "addr": "0x00409BC7",
+        "size": 53,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetSceneLightRGB",
+        "addr": "0x00409BFC",
+        "size": 268,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_LoadCachedTexture",
+        "addr": "0x00409D08",
+        "size": 635,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_TextureDestroyCallback",
+        "addr": "0x00409F83",
+        "size": 320,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_LoadFrameHierarchy",
+        "addr": "0x0040A0C3",
+        "size": 249,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_LoadTextureCallback",
+        "addr": "0x0040A1BC",
+        "size": 167,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetMeshBuilderPerspectiveCallback",
+        "addr": "0x0040A263",
+        "size": 80,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_LoadMeshBuilderFile",
+        "addr": "0x0040A2B3",
+        "size": 303,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_LoadAnimationSetFile",
+        "addr": "0x0040A3E2",
+        "size": 186,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetSceneBackgroundRGB",
+        "addr": "0x0040A49C",
+        "size": 46,
+        "header": "render/d3drm_scene.h"
+      },
+      {
+        "name": "D3drm_SetSceneBackgroundColor",
+        "addr": "0x0040A4CA",
+        "size": 38,
+        "header": "render/d3drm_scene.h"
+      }
+    ],
+    "src/game/render/ddraw_device.c": [
+      {
+        "name": "Render_RenderFrameAndPresent",
+        "addr": "0x0040A4F0",
+        "size": 293,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_ForceUpdateViewportRect",
+        "addr": "0x0040A615",
+        "size": 300,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_SwitchDisplayMode",
+        "addr": "0x0040A741",
+        "size": 431,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_UpdateSupportedModeFlags",
+        "addr": "0x0040A8F0",
+        "size": 93,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_ReleaseDeviceResources",
+        "addr": "0x0040A94D",
+        "size": 339,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_EnterFullscreenMode",
+        "addr": "0x0040AAA0",
+        "size": 704,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_CreatePrimaryAndBackBuffers",
+        "addr": "0x0040AD60",
+        "size": 562,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_CreateZBufferSurface",
+        "addr": "0x0040AF92",
+        "size": 288,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_CreateD3D2DeviceAndEnumFormats",
+        "addr": "0x0040B0B2",
+        "size": 184,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_EnumTextureFormatsCallback",
+        "addr": "0x0040B16A",
+        "size": 253,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_ValidateDeviceNoOp",
+        "addr": "0x0040B267",
+        "size": 10,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_ConfigureD3DRMDeviceState",
+        "addr": "0x0040B271",
+        "size": 610,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_AdjustWindowedBounds",
+        "addr": "0x0040B503",
+        "size": 684,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_SwitchD3DDriver",
+        "addr": "0x0040B7AF",
+        "size": 249,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_InitializeDirect3DRM",
+        "addr": "0x0040B8A8",
+        "size": 1767,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_CreateDirectDrawPrimary",
+        "addr": "0x0040BF8F",
+        "size": 428,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_EnumDisplayModesCallback",
+        "addr": "0x0040C13B",
+        "size": 98,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_EnumD3DDevicesCallback",
+        "addr": "0x0040C19D",
+        "size": 320,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_ShutdownDirect3DRM",
+        "addr": "0x0040C2DD",
+        "size": 316,
+        "header": "render/ddraw_device.h"
+      },
+      {
+        "name": "Render_GetRefCountAndRelease",
+        "addr": "0x0040C420",
+        "size": 38,
+        "header": "render/ddraw_device.h"
+      }
+    ],
+    "src/game/render/ddraw_surface.c": [
+      {
+        "name": "Gfx_ClearSurfaceRect",
+        "addr": "0x0040C446",
+        "size": 259,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_ClearSurfaceDirectLock",
+        "addr": "0x0040C549",
+        "size": 86,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_BltSurfaceRegion",
+        "addr": "0x0040C59F",
+        "size": 382,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_ClipSurfaceBltRect",
+        "addr": "0x0040C71D",
+        "size": 290,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_PresentHelperBackBuffer",
+        "addr": "0x0040C83F",
+        "size": 188,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_FlipToGdiSurfaceIfFullscreen",
+        "addr": "0x0040C8FB",
+        "size": 57,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_SetSurfaceSrcColorKey",
+        "addr": "0x0040C934",
+        "size": 46,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_ConvertRgbToSurfaceColor",
+        "addr": "0x0040C962",
+        "size": 112,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_CreateOffscreenSurface",
+        "addr": "0x0040C9D2",
+        "size": 98,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_LoadBitmapResOrFile",
+        "addr": "0x0040CA34",
+        "size": 132,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_CopyBitmapToSurface",
+        "addr": "0x0040CAB8",
+        "size": 397,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_CreateSurfaceFromBitmap",
+        "addr": "0x0040CC45",
+        "size": 179,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_SetHelperClipperWindow",
+        "addr": "0x0040CCF8",
+        "size": 63,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_EnumHelperDisplayModes",
+        "addr": "0x0040CD37",
+        "size": 41,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_AttachHelperToRenderCtx",
+        "addr": "0x0040CD60",
+        "size": 76,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Render_CreateOffscreenSurface",
+        "addr": "0x0040CDAC",
+        "size": 733,
+        "header": "render/ddraw_surface.h"
+      },
+      {
+        "name": "Gfx_ReleaseHelperDirectDraw",
+        "addr": "0x0040D089",
+        "size": 47,
+        "header": "render/ddraw_surface.h"
+      }
+    ],
+    "src/game/input/dinput_joy.c": [
+      {
+        "name": "Input_LookupHresultText",
+        "addr": "0x0040D0C0",
+        "size": 69,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_FormatLogLine",
+        "addr": "0x0040D105",
+        "size": 52,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_PollKeyboard",
+        "addr": "0x0040D140",
+        "size": 195,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_PollAllJoysticks",
+        "addr": "0x0040D203",
+        "size": 272,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_GetJoystickCount",
+        "addr": "0x0040D313",
+        "size": 73,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_GetJoystickCaps",
+        "addr": "0x0040D35C",
+        "size": 61,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_GetJoystickStatePtr",
+        "addr": "0x0040D399",
+        "size": 61,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_SetJoystickAxisRange",
+        "addr": "0x0040D3D6",
+        "size": 158,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_SetJoystickDeadzone",
+        "addr": "0x0040D474",
+        "size": 153,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_AcquireAllDevices",
+        "addr": "0x0040D50D",
+        "size": 284,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_InitializeDirectInput",
+        "addr": "0x0040D629",
+        "size": 718,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_QueryJoystickCaps",
+        "addr": "0x0040D8F7",
+        "size": 580,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_EnumEffectsNoOp",
+        "addr": "0x0040DB3B",
+        "size": 12,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_FormatJoystickAxes",
+        "addr": "0x0040DB47",
+        "size": 495,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_ShutdownDirectInput",
+        "addr": "0x0040DD36",
+        "size": 284,
+        "header": "input/dinput_joy.h"
+      },
+      {
+        "name": "Input_IsEqualGuid",
+        "addr": "0x0040DE60",
+        "size": 28,
+        "header": "input/dinput_joy.h"
+      }
+    ],
+    "src/game/audio/dsound_sfx.c": [
+      {
+        "name": "Audio_GetBufferStatus",
+        "addr": "0x0040DE80",
+        "size": 27,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_PlaySoundBuffer",
+        "addr": "0x0040DE9B",
+        "size": 67,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_StartPollTimer",
+        "addr": "0x0040DEDE",
+        "size": 501,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_StopPollTimer",
+        "addr": "0x0040E0D3",
+        "size": 189,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_GetBufferPositions",
+        "addr": "0x0040E190",
+        "size": 64,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_CreateSoundBufferFromPcm",
+        "addr": "0x0040E1D0",
+        "size": 272,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_ReadWavHeaderAndPcm",
+        "addr": "0x0040E2E0",
+        "size": 318,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_LoadWavSoundBuffer",
+        "addr": "0x0040E41E",
+        "size": 202,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_DuplicateSoundBuffer",
+        "addr": "0x0040E4E8",
+        "size": 49,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_Query3DListener",
+        "addr": "0x0040E519",
+        "size": 48,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_Update3DBufferFromFrame",
+        "addr": "0x0040E549",
+        "size": 186,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_Update3DListenerFromFrame",
+        "addr": "0x0040E603",
+        "size": 148,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_InitializeDirectSound",
+        "addr": "0x0040E697",
+        "size": 684,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_CreateSoundDevice",
+        "addr": "0x0040E943",
+        "size": 134,
+        "header": "audio/dsound_sfx.h"
+      },
+      {
+        "name": "Audio_ShutdownDirectSound",
+        "addr": "0x0040E9C9",
+        "size": 85,
+        "header": "audio/dsound_sfx.h"
+      }
+    ],
+    "src/game/ui/gdi_text.c": [
+      {
+        "name": "Ui_DrawShadowedGdiText",
+        "addr": "0x0040EA20",
+        "size": 1055,
+        "header": "ui/gdi_text.h"
+      }
+    ],
+    "src/game/dungeon/dungeon_mesh.c": [
+      {
+        "name": "DungeonMesh_CellIndex",
+        "addr": "0x0040EE3F",
+        "size": 22,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_CanExpandRoomSide",
+        "addr": "0x0040EE55",
+        "size": 458,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_MeasureSideExpansion",
+        "addr": "0x0040F02F",
+        "size": 437,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_RotateDirection",
+        "addr": "0x0040F1F4",
+        "size": 47,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_CarveRoomCells",
+        "addr": "0x0040F223",
+        "size": 1541,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_PickExpandDirection",
+        "addr": "0x0040F828",
+        "size": 330,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_GenerateMazeRooms",
+        "addr": "0x0040F972",
+        "size": 2343,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_BuildFloorLayout",
+        "addr": "0x004102E9",
+        "size": 2864,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_FreeLayoutCells",
+        "addr": "0x00410E49",
+        "size": 77,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_BuildWallBlock",
+        "addr": "0x00410E96",
+        "size": 1928,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_SpawnGroundDrop",
+        "addr": "0x0041161E",
+        "size": 725,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_DropTextureCallback",
+        "addr": "0x004118F3",
+        "size": 131,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_FindNearestGroundDrop",
+        "addr": "0x00411976",
+        "size": 297,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonMesh_RemoveGroundDrop",
+        "addr": "0x00411A9F",
+        "size": 66,
+        "header": "dungeon/dungeon_mesh.h"
+      }
+    ],
+    "src/game/dungeon/dungeon_props.c": [
+      {
+        "name": "DungeonProps_PopulateRoomObjects",
+        "addr": "0x00411AE1",
+        "size": 1998,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_AddFloorOrCeilingQuad",
+        "addr": "0x004122BF",
+        "size": 851,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_PlanFloorMonsters",
+        "addr": "0x00412622",
+        "size": 1481,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_CreateCachedActor",
+        "addr": "0x00412BEB",
+        "size": 51,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_UpdateActiveRoomMonsters",
+        "addr": "0x00412C1E",
+        "size": 2186,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_CountLivingMonsters",
+        "addr": "0x004134A8",
+        "size": 75,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_SetMonsterTransform",
+        "addr": "0x004134F3",
+        "size": 494,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_GetMonsterTransform",
+        "addr": "0x004136E1",
+        "size": 158,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_LoadFloorMonstersAndLoot",
+        "addr": "0x0041377F",
+        "size": 2225,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "DungeonProps_SpawnBossEncounter",
+        "addr": "0x00414030",
+        "size": 595,
+        "header": "dungeon/dungeon_mesh.h"
+      },
+      {
+        "name": "Dungeon_ClearFloorProps",
+        "addr": "0x00414283",
+        "size": 869,
+        "header": "dungeon/dungeon_mesh.h"
+      }
+    ],
+    "src/game/dungeon/dungeon_loader.c": [
+      {
+        "name": "Dungeon_LoadFloorModels",
+        "addr": "0x004145E8",
+        "size": 7817,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "DungeonLoad_FindRoomAtCell",
+        "addr": "0x004164D4",
+        "size": 176,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_FormatFloorDataPaths",
+        "addr": "0x00416584",
+        "size": 343,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_LoadIndexAndStructure",
+        "addr": "0x004166DB",
+        "size": 368,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_SetupFloorLighting",
+        "addr": "0x0041684B",
+        "size": 1368,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "DungeonLoad_RegisterDynamicCollider",
+        "addr": "0x00416DA3",
+        "size": 267,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "DungeonLoad_UpdateColliderFrame",
+        "addr": "0x00416EAE",
+        "size": 20,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "DungeonLoad_UnregisterDynamicCollider",
+        "addr": "0x00416EC2",
+        "size": 104,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_CheckWallCollision",
+        "addr": "0x00416F2A",
+        "size": 2235,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_SetupFloorFogAndLight",
+        "addr": "0x004177E5",
+        "size": 2483,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_LoadStage",
+        "addr": "0x004181B8",
+        "size": 2068,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_GetStageFloorIndex",
+        "addr": "0x00418A35",
+        "size": 131,
+        "header": "dungeon/dungeon_loader.h"
+      },
+      {
+        "name": "Dungeon_ResolveCameraCollision",
+        "addr": "0x00418AB8",
+        "size": 132,
+        "header": "dungeon/dungeon_loader.h"
+      }
+    ],
+    "src/game/dungeon/dungeon_stage.c": [
+      {
+        "name": "Dungeon_SetupStageProps",
+        "addr": "0x00418B3C",
+        "size": 7810,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "DungeonStage_IsPropEnabled",
+        "addr": "0x0041A9BE",
+        "size": 26,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "DungeonStage_TestPointInPropBounds",
+        "addr": "0x0041A9D8",
+        "size": 2669,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "Dungeon_ClearStageActors",
+        "addr": "0x0041B445",
+        "size": 179,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "Dungeon_CleanupCachedFloorFiles",
+        "addr": "0x0041B4F8",
+        "size": 667,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "DungeonStage_BuildExeRelativePath",
+        "addr": "0x0041B793",
+        "size": 157,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "Dungeon_ResetStageProgress",
+        "addr": "0x0041B830",
+        "size": 230,
+        "header": "dungeon/dungeon_stage.h"
+      },
+      {
+        "name": "Dungeon_FreeFloorData",
+        "addr": "0x0041B916",
+        "size": 49,
+        "header": "dungeon/dungeon_stage.h"
+      }
+    ],
+    "src/game/actors/actor_ai.c": [
+      {
+        "name": "Actor_LoadVillageState",
+        "addr": "0x0041B947",
+        "size": 1008,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_WriteAutomapQuadVerts",
+        "addr": "0x0041BD37",
+        "size": 2229,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_CalcAutomapAlpha",
+        "addr": "0x0041C5EC",
+        "size": 77,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_ProjectAutomapQuad",
+        "addr": "0x0041C639",
+        "size": 941,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_RebuildAutomapGeometry",
+        "addr": "0x0041C9E6",
+        "size": 4187,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_DrawAutomapMarker",
+        "addr": "0x0041DA41",
+        "size": 541,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_GetMapGridHeight",
+        "addr": "0x0041DC5E",
+        "size": 10,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "Actor_SubmitScreenQuadStrip",
+        "addr": "0x0041DC70",
+        "size": 41,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_RenderD3dPrimitives",
+        "addr": "0x0041DC99",
+        "size": 1831,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_CreateBlendMaterial",
+        "addr": "0x0041E3C0",
+        "size": 266,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "Actor_BlendColorChannels",
+        "addr": "0x0041E4CA",
+        "size": 335,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "Actor_SubmitParticleBillboard",
+        "addr": "0x0041E619",
+        "size": 1361,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_MeasureBillboardScreenRadius",
+        "addr": "0x0041EB6A",
+        "size": 141,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_CreateParticleBillboard",
+        "addr": "0x0041EBF7",
+        "size": 270,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_ParticleBillboardVisualCb",
+        "addr": "0x0041ED05",
+        "size": 40,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_ParticleBillboardDestroyCb",
+        "addr": "0x0041ED2D",
+        "size": 15,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_SpawnTrailRibbonSegment",
+        "addr": "0x0041ED3C",
+        "size": 577,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_TrailRibbonVisualCb",
+        "addr": "0x0041EF7D",
+        "size": 1914,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_TrailRibbonBoneDestroyCb",
+        "addr": "0x0041F6F7",
+        "size": 47,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "ActorAi_TrailRibbonFrameDestroyCb",
+        "addr": "0x0041F726",
+        "size": 60,
+        "header": "actors/actor_ai.h"
+      },
+      {
+        "name": "Actor_SpawnParticleBurst",
+        "addr": "0x0041F762",
+        "size": 1960,
+        "header": "actors/actor_ai.h"
+      }
+    ],
+    "src/game/actors/npc_dialogue.c": [
+      {
+        "name": "NpcEvent_TransformWorldToScreen",
+        "addr": "0x004264EF",
+        "size": 138,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_BuildSpriteVertex",
+        "addr": "0x00426579",
+        "size": 142,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "Npc_LoadPortraitSurface",
+        "addr": "0x00426607",
+        "size": 921,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_BillboardMoveCallback",
+        "addr": "0x004269BA",
+        "size": 706,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_BillboardParentDestroyCb",
+        "addr": "0x00426CA4",
+        "size": 71,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_BillboardSelfDestroyCb",
+        "addr": "0x00426CEB",
+        "size": 121,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_ClearQuadHelper",
+        "addr": "0x00426D70",
+        "size": 53,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_RepeatCallback",
+        "addr": "0x00426DB0",
+        "size": 39,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_GetD3dTextureHandle",
+        "addr": "0x00426DE0",
+        "size": 17,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_UpdateBossMonsterAi",
+        "addr": "0x00426E00",
+        "size": 1899,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "NpcEvent_SelectMonsterAiAction",
+        "addr": "0x00427602",
+        "size": 912,
+        "header": "actors/npc_dialogue.h"
+      },
+      {
+        "name": "Npc_UpdateDungeonMonsterAi",
+        "addr": "0x004279B8",
+        "size": 2427,
+        "header": "actors/npc_dialogue.h"
+      }
+    ],
+    "src/game/gameplay/item_system.c": [
+      {
+        "name": "Item_BuildDisplayName",
+        "addr": "0x00428690",
+        "size": 1032,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_GenerateDrop",
+        "addr": "0x00428A98",
+        "size": 653,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_ComputeEffectiveStats",
+        "addr": "0x00428D25",
+        "size": 433,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_FindDefByName",
+        "addr": "0x00428ED6",
+        "size": 96,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_GetDisplayLabel",
+        "addr": "0x00428F36",
+        "size": 125,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_GiveToPlayer",
+        "addr": "0x00428FB3",
+        "size": 181,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_ApplyConsumableEffect",
+        "addr": "0x00429068",
+        "size": 1547,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_OpenUseItemMenu",
+        "addr": "0x00429673",
+        "size": 298,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_CanEquipItem",
+        "addr": "0x0042979D",
+        "size": 243,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_LoadItemDat",
+        "addr": "0x004298A0",
+        "size": 96,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_AttachEquipmentVisual",
+        "addr": "0x00429900",
+        "size": 966,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_WeaponFrameResetCallback",
+        "addr": "0x00429CC6",
+        "size": 70,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_WeaponLoadTextureCallback",
+        "addr": "0x00429D0C",
+        "size": 41,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_BindWeaponEdgeHiltFrameCallback",
+        "addr": "0x00429D35",
+        "size": 294,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_BindShieldFrameCallback",
+        "addr": "0x00429E5B",
+        "size": 119,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_DetachEquipmentVisual",
+        "addr": "0x00429ED2",
+        "size": 58,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_HasWeaponEquipped",
+        "addr": "0x00429F0C",
+        "size": 111,
+        "header": "gameplay/item_system.h"
+      },
+      {
+        "name": "Item_OpenInventoryMenu",
+        "addr": "0x00429F7B",
+        "size": 127,
+        "header": "gameplay/item_system.h"
+      }
+    ],
+    "src/game/gameplay/equip_menu.c": [
+      {
+        "name": "Equip_RenderInventoryMenu",
+        "addr": "0x00429FFA",
+        "size": 5720,
+        "header": "gameplay/equip_menu.h"
+      },
+      {
+        "name": "Equip_HandleMainMenuEvent",
+        "addr": "0x0042B6B6",
+        "size": 1127,
+        "header": "gameplay/equip_menu.h"
+      },
+      {
+        "name": "Equip_BuildItemTraitText",
+        "addr": "0x0042BB1D",
+        "size": 1323,
+        "header": "gameplay/equip_menu.h"
+      },
+      {
+        "name": "Equip_HandleSlotSelectEvent",
+        "addr": "0x0042C058",
+        "size": 564,
+        "header": "gameplay/equip_menu.h"
+      },
+      {
+        "name": "Shop_GenerateMerchantStock",
+        "addr": "0x0042C28C",
+        "size": 1172,
+        "header": "gameplay/equip_menu.h"
+      }
+    ],
+    "src/game/gameplay/shop_town.c": [
+      {
+        "name": "Shop_OpenUseItemSelectMenu",
+        "addr": "0x0042C720",
+        "size": 832,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_RenderMerchantMenu",
+        "addr": "0x0042CA60",
+        "size": 3882,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_UseItemSelectEvent",
+        "addr": "0x0042D99A",
+        "size": 78,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_OpenDropItemSelectMenu",
+        "addr": "0x0042D9E8",
+        "size": 768,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_DropItemSelectEvent",
+        "addr": "0x0042DCE8",
+        "size": 252,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_DropConfirmEvent",
+        "addr": "0x0042DDE4",
+        "size": 198,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_TryInteractWithMerchantNpc",
+        "addr": "0x0042DEAA",
+        "size": 446,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_OpenMerchantMainMenu",
+        "addr": "0x0042E068",
+        "size": 214,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_HandleBuySellMenu",
+        "addr": "0x0042E13E",
+        "size": 1608,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_SellItemListEvent",
+        "addr": "0x0042E7A6",
+        "size": 418,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_SellConfirmEvent",
+        "addr": "0x0042E948",
+        "size": 278,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_BuyItemListEvent",
+        "addr": "0x0042EA5E",
+        "size": 362,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_BuyConfirmEvent",
+        "addr": "0x0042EBC8",
+        "size": 215,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_IdentifyItemListEvent",
+        "addr": "0x0042EC9F",
+        "size": 441,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Shop_IdentifyConfirmEvent",
+        "addr": "0x0042EE58",
+        "size": 235,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_OpenClassChangePrompt",
+        "addr": "0x0042EF43",
+        "size": 236,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_ClassChangeSelectEvent",
+        "addr": "0x0042F02F",
+        "size": 401,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_ClassChangeConfirmEvent",
+        "addr": "0x0042F1C0",
+        "size": 443,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_ApplyProfessionChange",
+        "addr": "0x0042F37B",
+        "size": 402,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_LovePotionConfirmEvent",
+        "addr": "0x0042F50D",
+        "size": 116,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_OpenDungeonEntryPrompt",
+        "addr": "0x0042F581",
+        "size": 340,
+        "header": "gameplay/shop_town.h"
+      },
+      {
+        "name": "Town_DungeonEntrySelectEvent",
+        "addr": "0x0042F6D5",
+        "size": 192,
+        "header": "gameplay/shop_town.h"
+      }
+    ],
+    "src/game/ui/hud_panels.c": [
+      {
+        "name": "Hud_ReleaseBackdropSurface",
+        "addr": "0x0042F7A0",
+        "size": 240,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ReloadBackdropSurfaceNamed",
+        "addr": "0x0042F890",
+        "size": 104,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ReloadBackdropSurface",
+        "addr": "0x0042F8F8",
+        "size": 45,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ShadowVisualCallback",
+        "addr": "0x0042F925",
+        "size": 79,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_DrawPanoramaBackdrop",
+        "addr": "0x0042F974",
+        "size": 602,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ResetSceneSkyAndSprites",
+        "addr": "0x0042FBCE",
+        "size": 266,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_CreateFloorGridMesh",
+        "addr": "0x0042FCD8",
+        "size": 900,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_DestroyFloorGridVisualCallback",
+        "addr": "0x0043006C",
+        "size": 257,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_CreateQuadMeshVisual",
+        "addr": "0x0043016D",
+        "size": 962,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_CreateBillboardSprite",
+        "addr": "0x0043052F",
+        "size": 560,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_BillboardSpriteRenderCallback",
+        "addr": "0x0043075F",
+        "size": 225,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_DestroyBillboardSpriteCallback",
+        "addr": "0x00430840",
+        "size": 65,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_CreatePointLightOnFrame",
+        "addr": "0x00430881",
+        "size": 167,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_SpawnProjectileFx",
+        "addr": "0x00430930",
+        "size": 2447,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileMoveCallback",
+        "addr": "0x004312BF",
+        "size": 74,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileRenderCallback",
+        "addr": "0x00431309",
+        "size": 433,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileTickCallback",
+        "addr": "0x004314BA",
+        "size": 2527,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileTargetDestroyCallback",
+        "addr": "0x00431E99",
+        "size": 47,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileDestroyCallback",
+        "addr": "0x00431EC8",
+        "size": 128,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileImpactCallback",
+        "addr": "0x00431F48",
+        "size": 172,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ProjectileCollisionMoveCallback",
+        "addr": "0x00431FF4",
+        "size": 157,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_CreateTrailBeamVisual",
+        "addr": "0x00432091",
+        "size": 330,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_TrailBeamMoveCallback",
+        "addr": "0x004321DB",
+        "size": 378,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_DestroyTrailBeamCallback",
+        "addr": "0x00432355",
+        "size": 24,
+        "header": "ui/hud_panels.h"
+      },
+      {
+        "name": "Hud_ShowToastMessage",
+        "addr": "0x00432370",
+        "size": 730,
+        "header": "ui/hud_panels.h"
+      }
+    ],
+    "src/game/app/win_main.c": [
+      {
+        "name": "App_ConsumeCheatCode",
+        "addr": "0x0043264A",
+        "size": 76,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_SetMovieProgress",
+        "addr": "0x00432696",
+        "size": 41,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_GetMovieProgress",
+        "addr": "0x004326BF",
+        "size": 11,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_StopMovieOverlay",
+        "addr": "0x004326CA",
+        "size": 37,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_StartMovieOverlay",
+        "addr": "0x004326EF",
+        "size": 102,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_UpdateMovieOverlay",
+        "addr": "0x00432755",
+        "size": 350,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_PreRenderBackdropAndMovie",
+        "addr": "0x004328B3",
+        "size": 92,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_QueueSfxPlayback",
+        "addr": "0x0043290F",
+        "size": 60,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_WinMain",
+        "addr": "0x0043294B",
+        "size": 3237,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_DrawDebugFpsOverlay",
+        "addr": "0x004335F0",
+        "size": 475,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_ApplyWindowModeStyle",
+        "addr": "0x004337CB",
+        "size": 105,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_CreateMainWindow",
+        "addr": "0x00433834",
+        "size": 503,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_MainWndProc",
+        "addr": "0x00433A2B",
+        "size": 1420,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_RecreateOffscreenWorkSurface",
+        "addr": "0x004340CA",
+        "size": 83,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_ApplyEaxEnvironment",
+        "addr": "0x0043411D",
+        "size": 298,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_UpdateAudioListener",
+        "addr": "0x004342D3",
+        "size": 733,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_OnRenderShutdownCallback",
+        "addr": "0x004345B0",
+        "size": 15,
+        "header": "app/win_main.h"
+      },
+      {
+        "name": "App_ScaleColorAlpha",
+        "addr": "0x004345C0",
+        "size": 231,
+        "header": "app/win_main.h"
+      }
+    ],
+    "src/game/core/game_loop.c": [
+      {
+        "name": "GameUi_DrawShadedPanelRect",
+        "addr": "0x004346A7",
+        "size": 2528,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_Push",
+        "addr": "0x00435087",
+        "size": 417,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_UpdateAndDrawAll",
+        "addr": "0x00435228",
+        "size": 104,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_UpdateTop",
+        "addr": "0x00435290",
+        "size": 1843,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_DrawBox",
+        "addr": "0x004359C3",
+        "size": 1851,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_GetDepth",
+        "addr": "0x004360FE",
+        "size": 10,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_CloseAll",
+        "addr": "0x00436108",
+        "size": 149,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_OpenRenderOptions",
+        "addr": "0x0043619D",
+        "size": 127,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_RenderOptionsEvent",
+        "addr": "0x0043621C",
+        "size": 400,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_RenderOptionsDraw",
+        "addr": "0x004363BC",
+        "size": 1619,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_OpenQuitConfirm",
+        "addr": "0x00436A1F",
+        "size": 209,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_QuitConfirmEvent",
+        "addr": "0x00436AF0",
+        "size": 130,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_OpenRestoreMenu",
+        "addr": "0x00436B72",
+        "size": 163,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_RestoreWaitDraw",
+        "addr": "0x00436C15",
+        "size": 26,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_RestoreMenuEvent",
+        "addr": "0x00436C2F",
+        "size": 316,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_OpenTitleMenu",
+        "addr": "0x00436D6B",
+        "size": 174,
+        "header": "core/game_loop.h"
+      },
+      {
+        "name": "GameMenu_TitleScreenRender",
+        "addr": "0x00436E19",
+        "size": 122,
+        "header": "core/game_loop.h"
+      }
+    ],
+    "src/game/ui/title_char_create.c": [
+      {
+        "name": "Title_MainMenuEvent",
+        "addr": "0x00436E93",
+        "size": 645,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_OpenProfessionMenu",
+        "addr": "0x00437128",
+        "size": 157,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_DrawProfessionMenu",
+        "addr": "0x004371C5",
+        "size": 496,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_OpenGenderMenu",
+        "addr": "0x004373B5",
+        "size": 162,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_DrawGenderMenu",
+        "addr": "0x00437457",
+        "size": 511,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_OpenNameEntryMenu",
+        "addr": "0x00437656",
+        "size": 179,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_NameEntryEvent",
+        "addr": "0x00437709",
+        "size": 232,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "CharCreate_DrawNameEntryMenu",
+        "addr": "0x004377F1",
+        "size": 520,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpenOverwriteConfirmMenu",
+        "addr": "0x004379F9",
+        "size": 158,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OverwriteConfirmEvent",
+        "addr": "0x00437A97",
+        "size": 1095,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpenLoadConfirmMenu",
+        "addr": "0x00437EDE",
+        "size": 177,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_LoadConfirmEvent",
+        "addr": "0x00437F8F",
+        "size": 116,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_CreditsMovieTickCallback",
+        "addr": "0x00438003",
+        "size": 210,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpenCreditsSequence",
+        "addr": "0x004380D5",
+        "size": 124,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_DrawCreditsRoll",
+        "addr": "0x00438151",
+        "size": 846,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_DrawCopyrightScreen",
+        "addr": "0x0043849F",
+        "size": 668,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpenNewGameSequence",
+        "addr": "0x0043873B",
+        "size": 129,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_UpdateOpeningCutscene",
+        "addr": "0x004387BC",
+        "size": 1720,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpeningCutsceneEvent",
+        "addr": "0x00438E9C",
+        "size": 159,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpenGameOverSequence",
+        "addr": "0x00438F3B",
+        "size": 124,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_UpdateGameOverSequence",
+        "addr": "0x00438FB7",
+        "size": 430,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_GameOverEvent",
+        "addr": "0x00439179",
+        "size": 233,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_OpenBossDialogSequence",
+        "addr": "0x00439262",
+        "size": 269,
+        "header": "ui/title_char_create.h"
+      },
+      {
+        "name": "Title_BossDialogRenderStub",
+        "addr": "0x00439383",
+        "size": 30,
+        "header": "ui/title_char_create.h"
+      }
+    ],
+    "src/game/core/story_events.c": [
+      {
+        "name": "Story_DialogSequenceEvent",
+        "addr": "0x004393A1",
+        "size": 564,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_StartEndingCutscene",
+        "addr": "0x004395D5",
+        "size": 134,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_CutsceneAllowSkipRender",
+        "addr": "0x0043965B",
+        "size": 10,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_EndingCutsceneEvent",
+        "addr": "0x00439665",
+        "size": 559,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_ApplyEndingCameraPreset",
+        "addr": "0x00439894",
+        "size": 346,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_EndingMovieTick",
+        "addr": "0x004399EE",
+        "size": 2390,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_StartGardenCutscene",
+        "addr": "0x0043A360",
+        "size": 191,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_GardenRender",
+        "addr": "0x0043A41F",
+        "size": 24,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_GardenCutsceneEvent",
+        "addr": "0x0043A437",
+        "size": 517,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_GardenMovieTick",
+        "addr": "0x0043A63C",
+        "size": 1324,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_ApplyGardenCameraPreset",
+        "addr": "0x0043AB68",
+        "size": 472,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_StartPuppyCutscene",
+        "addr": "0x0043AD40",
+        "size": 129,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_PuppyCutsceneRender",
+        "addr": "0x0043ADC1",
+        "size": 860,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_PuppyCutsceneEvent",
+        "addr": "0x0043B135",
+        "size": 159,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_StartTowerCutscene",
+        "addr": "0x0043B1D4",
+        "size": 129,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_TowerCutsceneRender",
+        "addr": "0x0043B255",
+        "size": 822,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_TowerCutsceneEvent",
+        "addr": "0x0043B58B",
+        "size": 149,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_StartFinalBossIntro",
+        "addr": "0x0043B620",
+        "size": 124,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_FinalBossIntroRender",
+        "addr": "0x0043B69C",
+        "size": 348,
+        "header": "core/story_events.h"
+      },
+      {
+        "name": "Story_FinalBossIntroEvent",
+        "addr": "0x0043B7F8",
+        "size": 165,
+        "header": "core/story_events.h"
+      }
+    ],
+    "src/game/video/avi_player.c": [
+      {
+        "name": "Video_OpenAviStream",
+        "addr": "0x0043B8A0",
+        "size": 530,
+        "header": "video/avi_player.h"
+      },
+      {
+        "name": "Video_DrawAviFrame",
+        "addr": "0x0043BAB2",
+        "size": 183,
+        "header": "video/avi_player.h"
+      },
+      {
+        "name": "Video_CloseAviStream",
+        "addr": "0x0043BB69",
+        "size": 122,
+        "header": "video/avi_player.h"
+      }
+    ],
+    "src/game/audio/bgm_player.c": [
+      {
+        "name": "Audio_CdAudioWndProc",
+        "addr": "0x0043BBF0",
+        "size": 1288,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_SendMciCommand",
+        "addr": "0x0043C0F8",
+        "size": 69,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_QueryCdTrackLengths",
+        "addr": "0x0043C13D",
+        "size": 413,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_StopCdDevice",
+        "addr": "0x0043C2DA",
+        "size": 160,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_BgmThreadProc",
+        "addr": "0x0043C37A",
+        "size": 1074,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_BgmWindowProc",
+        "addr": "0x0043C7B1",
+        "size": 686,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_CreateBgmWindow",
+        "addr": "0x0043CA5F",
+        "size": 240,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_DestroyBgmWindow",
+        "addr": "0x0043CB4F",
+        "size": 98,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_PlayBgm",
+        "addr": "0x0043CBB1",
+        "size": 127,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_StopBgm",
+        "addr": "0x0043CC30",
+        "size": 37,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_SetBgmPause",
+        "addr": "0x0043CC55",
+        "size": 40,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_SetBgmVolume",
+        "addr": "0x0043CC7D",
+        "size": 40,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_FadeBgmVolumeNoOp",
+        "addr": "0x0043CCA5",
+        "size": 5,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_IsBgmFading",
+        "addr": "0x0043CCAA",
+        "size": 17,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_GetBgmElapsedMs",
+        "addr": "0x0043CCBB",
+        "size": 39,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_IsBgmReady",
+        "addr": "0x0043CCE2",
+        "size": 10,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_IsBgmPlaying",
+        "addr": "0x0043CCEC",
+        "size": 10,
+        "header": "audio/bgm_player.h"
+      },
+      {
+        "name": "Audio_IsBgmLooping",
+        "addr": "0x0043CCF6",
+        "size": 10,
+        "header": "audio/bgm_player.h"
+      }
+    ],
+    "src/game/app/setup_dialog.c": [
+      {
+        "name": "Setup_WaitDialogProc",
+        "addr": "0x0043CD00",
+        "size": 537,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_MainSheetProc",
+        "addr": "0x0043CF19",
+        "size": 2482,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_PopulateDisplayModes",
+        "addr": "0x0043D8DB",
+        "size": 1080,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_EnumDisplayModeCallback",
+        "addr": "0x0043DD13",
+        "size": 138,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_MatchDisplayDeviceCallback",
+        "addr": "0x0043DD9D",
+        "size": 219,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_GraphicsTabProc",
+        "addr": "0x0043DE78",
+        "size": 848,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_RefreshGraphicsControls",
+        "addr": "0x0043E20B",
+        "size": 803,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_AudioTabProc",
+        "addr": "0x0043E52E",
+        "size": 3778,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_MatchSoundDeviceCallback",
+        "addr": "0x0043F461",
+        "size": 121,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_ApplyTestBufferEax",
+        "addr": "0x0043F4DA",
+        "size": 109,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_OpenPropertySheet",
+        "addr": "0x0043F547",
+        "size": 1079,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_CaptureJoyButtonProc",
+        "addr": "0x0043F9AD",
+        "size": 302,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_PopulateJoyButtons",
+        "addr": "0x0043FADB",
+        "size": 458,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_EnumJoyButtonCallback",
+        "addr": "0x0043FCA5",
+        "size": 86,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_SummaryTabProc",
+        "addr": "0x0043FCFB",
+        "size": 587,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_EnumDisplayDriverCallback",
+        "addr": "0x0043FF46",
+        "size": 531,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_EnumD3dDeviceCallback",
+        "addr": "0x00440159",
+        "size": 189,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_EnumSoundDriverCallback",
+        "addr": "0x00440216",
+        "size": 145,
+        "header": "app/setup_dialog.h"
+      },
+      {
+        "name": "Setup_EnumJoystickDeviceCallback",
+        "addr": "0x004402A7",
+        "size": 329,
+        "header": "app/setup_dialog.h"
+      }
+    ],
+    "src/game/render/dib_alpha.c": [
+      {
+        "name": "Dib_ParseAlphaHeader",
+        "addr": "0x004403F0",
+        "size": 261,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_FindTextureFormat",
+        "addr": "0x004404F5",
+        "size": 163,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_LoadBitmapResource",
+        "addr": "0x00440598",
+        "size": 828,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_CreatePaletteFromBitmap",
+        "addr": "0x004408D4",
+        "size": 237,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_GetDirectDrawFromDevice",
+        "addr": "0x004409C1",
+        "size": 126,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_LoadAlphaBitmapResource",
+        "addr": "0x00440A3F",
+        "size": 1139,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_SetTextureColorKey",
+        "addr": "0x00440EB2",
+        "size": 69,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_CopyBitmapToHolder",
+        "addr": "0x00440EF7",
+        "size": 166,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_CopyBitmapToMipSurface",
+        "addr": "0x00440F9D",
+        "size": 158,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_UploadTextureHolder",
+        "addr": "0x0044103B",
+        "size": 188,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_ReleaseTextureHolder",
+        "addr": "0x004410F7",
+        "size": 128,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_CreateBillboardQuad",
+        "addr": "0x00441180",
+        "size": 1256,
+        "header": "render/dib_alpha.h"
+      },
+      {
+        "name": "Dib_OrientBillboardToCamera",
+        "addr": "0x00441688",
+        "size": 117,
+        "header": "render/dib_alpha.h"
+      }
+    ],
+    "src/game/town/town_scene.c": [
+      {
+        "name": "Town_LoadSceneAndNpcs",
+        "addr": "0x004416FD",
+        "size": 4527,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_LoadTextureCallback",
+        "addr": "0x004429A6",
+        "size": 113,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_InitVillageScene",
+        "addr": "0x00442A17",
+        "size": 662,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_UpdateInteriorAndCollision",
+        "addr": "0x00442CAD",
+        "size": 3750,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_InteractWithInteriorNpc",
+        "addr": "0x00443B53",
+        "size": 2299,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_CheckWorldBoundsCollision",
+        "addr": "0x0044444E",
+        "size": 398,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_ClipCameraRayAgainstBuildings",
+        "addr": "0x004445DC",
+        "size": 1666,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_CleanupScene",
+        "addr": "0x00444C5E",
+        "size": 660,
+        "header": "town/town_scene.h"
+      },
+      {
+        "name": "Town_GetActiveBuildingZone",
+        "addr": "0x00444EF2",
+        "size": 49,
+        "header": "town/town_scene.h"
+      }
+    ],
+    "src/game/vfs/pak_loader.c": [
+      {
+        "name": "Vfs_LoadPackedAsset",
+        "addr": "0x00444F30",
+        "size": 672,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Vfs_ExtractPackedAsset",
+        "addr": "0x004451D0",
+        "size": 443,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Vfs_WriteRawFile",
+        "addr": "0x0044538B",
+        "size": 115,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Util_NextRandomRange",
+        "addr": "0x004453FE",
+        "size": 50,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Config_ReadRegistryValue",
+        "addr": "0x00445430",
+        "size": 233,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Config_ReadRegistryDword",
+        "addr": "0x00445519",
+        "size": 39,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Config_WriteRegistryValue",
+        "addr": "0x00445540",
+        "size": 339,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Config_WriteRegistryDword",
+        "addr": "0x00445693",
+        "size": 29,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Gdi_CreateFontSized",
+        "addr": "0x004456B0",
+        "size": 23,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Audio_FindMusicDrivePath",
+        "addr": "0x004456C7",
+        "size": 441,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Audio_FormatBgmTrackPath",
+        "addr": "0x00445880",
+        "size": 86,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Audio_PlayBgmTrackDefault",
+        "addr": "0x004458D6",
+        "size": 23,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Vfs_FormatAssetPath",
+        "addr": "0x004458ED",
+        "size": 44,
+        "header": "vfs/pak_loader.h"
+      },
+      {
+        "name": "Vfs_BuildExeRelativePath",
+        "addr": "0x00445919",
+        "size": 157,
+        "header": "vfs/pak_loader.h"
+      }
+    ],
+    "src/game/dungeon/dungeon_map.c": [
+      {
+        "name": "DungeonMap_PointNearSegment2D",
+        "addr": "0x004459C0",
+        "size": 278,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "DungeonMap_CheckFrameCollision",
+        "addr": "0x00445AD6",
+        "size": 3176,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "DungeonMap_CheckDoorTileTrigger",
+        "addr": "0x004467D9",
+        "size": 418,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "DungeonMap_InitColliderBinding",
+        "addr": "0x0044697B",
+        "size": 89,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "DungeonMap_ClipMovementRay",
+        "addr": "0x004469D4",
+        "size": 1441,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "DungeonMap_BuildSectorGeometry",
+        "addr": "0x00446F75",
+        "size": 7936,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "Math_AppendBasename",
+        "addr": "0x00448E75",
+        "size": 131,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "Math_CheckBoxIntersection",
+        "addr": "0x00448EF8",
+        "size": 264,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "DungeonMap_SyncActiveSectorVisibility",
+        "addr": "0x00449000",
+        "size": 545,
+        "header": "dungeon/dungeon_map.h"
+      },
+      {
+        "name": "Math_PointInQuad2D",
+        "addr": "0x00449221",
+        "size": 263,
+        "header": "dungeon/dungeon_map.h"
+      }
+    ],
+    "src/game/actors/spell_effects.c": [
+      {
+        "name": "SpellFx_ParticleBurstVisualCb",
+        "addr": "0x0041FF0A",
+        "size": 122,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ParticleBurstMoveCb",
+        "addr": "0x0041FF84",
+        "size": 1240,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ParticleBurstDestroyCb",
+        "addr": "0x0042045C",
+        "size": 15,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_CreateActorShadowVisual",
+        "addr": "0x0042046B",
+        "size": 225,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ActorShadowVisualCb",
+        "addr": "0x0042054C",
+        "size": 254,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RenderProjectedDisc",
+        "addr": "0x0042064A",
+        "size": 422,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ActorShadowMoveCb",
+        "addr": "0x004207F0",
+        "size": 39,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_AttachRibbonTrail",
+        "addr": "0x004210AB",
+        "size": 830,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RibbonTrailVisualCb",
+        "addr": "0x004213E9",
+        "size": 1891,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ClipBeamSegmentNearZ",
+        "addr": "0x00421B4C",
+        "size": 389,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RibbonTrailMoveCb",
+        "addr": "0x00421CD1",
+        "size": 198,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RibbonTrailDestroyCb",
+        "addr": "0x00421D97",
+        "size": 15,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "Fx_DrawGradientBar",
+        "addr": "0x004239D0",
+        "size": 629,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ShutdownSpriteTextures",
+        "addr": "0x00424E2D",
+        "size": 10,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ReleaseSpriteTextureHolders",
+        "addr": "0x00424E37",
+        "size": 24,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_DrawSpriteQuad",
+        "addr": "0x00424E4F",
+        "size": 5748,
+        "header": "actors/spell_effects.h"
+      }
+    ],
+    "src/game/actors/spell_emitters.c": [
+      {
+        "name": "SpellFx_SpawnParticleEmitter",
+        "addr": "0x00420817",
+        "size": 1179,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ParticleEmitterVisualCb",
+        "addr": "0x00420CB2",
+        "size": 92,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ParticleEmitterMoveCb",
+        "addr": "0x00420D0E",
+        "size": 803,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ParticleEmitterParentDestroyCb",
+        "addr": "0x00421031",
+        "size": 53,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ParticleEmitterSelfDestroyCb",
+        "addr": "0x00421066",
+        "size": 69,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SpawnShockwaveRing",
+        "addr": "0x00421DA6",
+        "size": 757,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ShockwaveRingVisualCb",
+        "addr": "0x0042209B",
+        "size": 1085,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ShockwaveRingMoveCb",
+        "addr": "0x004224D8",
+        "size": 118,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ShockwaveRingDestroyCb",
+        "addr": "0x0042254E",
+        "size": 15,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SpawnOrUpdateProjectile",
+        "addr": "0x004231A0",
+        "size": 1213,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ProjectileBurstVisualCb",
+        "addr": "0x0042365D",
+        "size": 122,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ProjectileBurstMoveCb",
+        "addr": "0x004236D7",
+        "size": 746,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_ProjectileBurstDestroyCb",
+        "addr": "0x004239C1",
+        "size": 15,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SpawnRadialBurst",
+        "addr": "0x00423C45",
+        "size": 1331,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RadialBurstParentMoveCb",
+        "addr": "0x00424178",
+        "size": 101,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RadialBurstDestroyCb",
+        "addr": "0x004241DD",
+        "size": 15,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SpawnRadialShard",
+        "addr": "0x004241EC",
+        "size": 717,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RadialShardVisualCb",
+        "addr": "0x004244B9",
+        "size": 421,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_RadialShardMoveCb",
+        "addr": "0x0042465E",
+        "size": 70,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_CalcVec3Midpoint",
+        "addr": "0x004246A4",
+        "size": 77,
+        "header": "actors/spell_effects.h"
+      }
+    ],
+    "src/game/actors/spell_auras.c": [
+      {
+        "name": "SpellFx_SpawnBarrierAura",
+        "addr": "0x0042255D",
+        "size": 779,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_BarrierAuraVisualCb",
+        "addr": "0x00422868",
+        "size": 1526,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_BarrierAuraMoveCb",
+        "addr": "0x00422E5E",
+        "size": 712,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_BarrierAuraSelfDestroyCb",
+        "addr": "0x00423126",
+        "size": 69,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_BarrierAuraParentDestroyCb",
+        "addr": "0x0042316B",
+        "size": 53,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_AttachWeaponAura",
+        "addr": "0x004246F1",
+        "size": 537,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_WeaponAuraVisualCb",
+        "addr": "0x0042490A",
+        "size": 89,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_WeaponAuraMoveCb",
+        "addr": "0x00424963",
+        "size": 397,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_AttachSocketEffect",
+        "addr": "0x00424AF0",
+        "size": 656,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SocketEffectVisualCb",
+        "addr": "0x00424D80",
+        "size": 96,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SocketEffectMoveCb",
+        "addr": "0x00424DE0",
+        "size": 62,
+        "header": "actors/spell_effects.h"
+      },
+      {
+        "name": "SpellFx_SocketEffectDestroyCb",
+        "addr": "0x00424E1E",
+        "size": 15,
+        "header": "actors/spell_effects.h"
+      }
+    ]
+  }
+}

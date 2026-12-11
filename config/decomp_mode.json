@@ -1,0 +1,10 @@
+{
+  "mode": "semantic",
+  "platform": "pc",
+  "game": "Midgard (English v1.0)",
+  "binary_id": "Midgard-en.exe",
+  "verify_label": "Semantic C99 + Clang Verify",
+  "compiler": "clang -std=gnu99",
+  "target_compiler": "MSVC 6.0 (x86)",
+  "sdk_policy": "quarantined"
+}
