@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "gameId": "pc-midgard-english-v1-0",
+  "gameKey": "midgard-english-v1-0",
+  "displayTitle": "Midgard",
+  "platform": "pc",
+  "platformLabel": "PC (Windows)",
+  "releaseDate": "1998",
+  "releaseYear": "1998",
+  "developer": "Baroque",
+  "publisher": "Baroque",
+  "genre": "Action RPG",
+  "summary": "Midgard (1998) is a classic isometric PC action RPG developed by Japanese studio Baroque featuring real-time dungeon combat, town shops, and keyboard/controller play.",
+  "libretroSystem": null,
+  "libretroName": null,
+  "wikipediaSlug": null,
+  "steamGridDbGameId": null
+}
