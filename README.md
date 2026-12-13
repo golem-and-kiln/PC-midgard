@@ -56,7 +56,7 @@
 - Applies the 30-byte local-music path fix at `0x4574A` (no mounted ISO needed) and ships the `dgVoodoo.conf` preset.
 - See [`qol-patch/README.md`](qol-patch/README.md) for CLI/GUI usage and local build instructions.
 
-## PC Port & Golem Play
+## PC Port & Golem
 
 This initial publication contains the clean-room semantic C99 decompilation (`src/`, `include/`, `config/`, `docs/`, `bridge/`) paired with the standalone BYO-ISO **SheeshFr QoL Patcher** source in [`qol-patch/`](qol-patch/).
 
