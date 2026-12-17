@@ -12,24 +12,13 @@
 
 ---
 
-**`midgard98`** splits the clean vanilla decompilation and the native PC port / mods into two unmistakable top-level folders for **Midgard** (PC):
-
-| Folder | Purpose |
-|---|---|
-| **[`Kiln Decomp/`](Kiln%20Decomp/)** | Clean-room vanilla semantic C99 decompilation (`src/`, `include/`, `config/`, `docs/`, `bridge/`) &mdash; kept strictly separate from PC port changes and mods so researchers can inspect or appraise the vanilla decomp directly. |
-| **[`Golem PC Port/`](Golem%20PC%20Port/)** | Native PC port source, HAL, patches, CMake build configuration, and siloed `mods/` built with **Kiln** for **Golem**. |
-
-Clean-room semantic C99 decompilation, recovered type definitions, symbol maps, and hardware documentation live under **`Kiln Decomp/`**, while the native PC port source and mods live under **`Golem PC Port/`**.
-
 > **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`Kiln Decomp/docs/GUIDE.md`)](Kiln%20Decomp/docs/GUIDE.md)** to jump straight to gameplay, combat, menu, audio, or save code.
 
 ## Kiln Decomp Progress
 
-- **C99 Source Units:** `36` clean files (`25,269` lines, `0` lint findings)
-- **Functions & Symbols:** `508` semantic C99 functions / `692` named symbols
-- **Recovered Types:** `213` structs / `3,122` named fields / `191` named globals
-
-## Subsystem Map (`Kiln Decomp/src/game/`)
+- 36 files totaling 25,269 lines of code
+- 508 functions with 692 symbols named
+- 213 structs, 3,122 fields, 191 globals
 
 | Folder | Files | Purpose |
 |---|---:|---|
@@ -47,10 +36,6 @@ Clean-room semantic C99 decompilation, recovered type definitions, symbol maps, 
 | [`Kiln Decomp/src/game/ui/`](Kiln%20Decomp/src/game/ui/) | 3 | HUD elements, text rendering, and screen transitions |
 | [`Kiln Decomp/src/game/vfs/`](Kiln%20Decomp/src/game/vfs/) | 1 | Vfs subsystem routines and state |
 | [`Kiln Decomp/src/game/video/`](Kiln%20Decomp/src/game/video/) | 1 | Video subsystem routines and state |
-
-## Golem PC Port Contents (`Golem PC Port/`)
-
-Clean-room C# **Midgard Setup + SheeshFr QoL Patcher** (src/, uild.ps1, dgvoodoo/dgVoodoo.conf) for **Midgard** (1998, Win32).
 
 ## Legal & Clean-Room Notice
 
