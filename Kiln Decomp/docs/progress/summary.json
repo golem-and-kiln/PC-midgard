@@ -4,7 +4,7 @@
  "platform": "pc",
  "mode": "semantic",
  "verify": "Semantic C99 + Clang Verify",
- "generated": "2026-12-04",
+ "generated": "2026-12-13",
  "measures": {
   "complete_code": 291722,
   "complete_code_percent": 100.0,
@@ -21,8 +21,11 @@
   "named_code": 0,
   "named_functions": 692,
   "oracle_verified_functions": 508,
+  "oracle_shadow_functions": 508,
+  "oracle_trace_only_functions": 0,
   "oracle_shadow_calls": 0,
   "oracle_shadow_mismatches": 0,
+  "shadow_verified": false,
   "semantic_verified_code": 291722,
   "semantic_verified_functions": 508,
   "total_code": 291722,
@@ -82,6 +85,7 @@
  ],
  "authored_c": {
   "files": 36,
+  "sdk_files": 0,
   "lines": 25269,
   "functions": 508,
   "code_bytes": 291722,
@@ -91,13 +95,17 @@
   "unresolved_extern_unique": 0,
   "unresolved_externs_sample": [],
   "lint_findings": 0,
-  "lint_by_rule": {}
+  "lint_by_rule": {},
+  "nul_corrupt_files": 0,
+  "nul_corrupt_sample": []
  },
  "readability": {
   "total_structs": 213,
   "recovered_structs": 213,
   "total_fields": 3122,
   "named_fields": 3122,
+  "unnamed_fields": 0,
+  "todo_fields": 0,
   "padding_fields": 0,
   "field_uses": 13163,
   "named_field_uses": 13163,
@@ -130,8 +138,11 @@
   "max_file_lines": 1203,
   "c_file_count": 36,
   "export_ready": true,
-  "export_dir": "exports/midgard98-golem",
-  "hex_globals_sample": []
+  "export_dir": "<path/to/midgard-english-v1-0-decomp>",
+  "hex_globals_sample": [],
+  "shadow_calls": 0,
+  "shadow_mismatches": 0,
+  "shadow_verified": false
  },
  "units": [
   {

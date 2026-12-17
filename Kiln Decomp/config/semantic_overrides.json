@@ -1,0 +1,2544 @@
+{
+  "functions": [
+    {
+      "name": "Status_LoadDataFile",
+      "addr": "0x00401000",
+      "unit": "src/game/combat/status_table.c"
+    },
+    {
+      "name": "Status_DrawHudLabels",
+      "addr": "0x00401060",
+      "unit": "src/game/combat/status_table.c"
+    },
+    {
+      "name": "Combat_UpdateUiLayoutRects",
+      "addr": "0x004013EA",
+      "unit": "src/game/combat/status_table.c"
+    },
+    {
+      "name": "Status_DrawColoredText",
+      "addr": "0x0040160D",
+      "unit": "src/game/combat/status_table.c"
+    },
+    {
+      "name": "Combat_InitEncounterState",
+      "addr": "0x004016C8",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_GetPlayerMaxHp",
+      "addr": "0x00401977",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_ClearSlimeTransform",
+      "addr": "0x004019BA",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_ProcessHitTarget",
+      "addr": "0x00401C34",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_UpdateActiveBattle",
+      "addr": "0x00401D24",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_FindEvadeDirection",
+      "addr": "0x00403727",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_CalcVectorDistance",
+      "addr": "0x0040381B",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_HitSoundFollowMoveCallback",
+      "addr": "0x0040385F",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_TriggerPlayerAttack",
+      "addr": "0x0040398D",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_TriggerCounterAttack",
+      "addr": "0x00403CB1",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_FindLineOfSightTarget",
+      "addr": "0x00403E3E",
+      "unit": "src/game/combat/combat_core.c"
+    },
+    {
+      "name": "Combat_ProcessDropsAndVictory",
+      "addr": "0x004040D4",
+      "unit": "src/game/combat/combat_drops.c"
+    },
+    {
+      "name": "CombatDrop_TrackSoundFollowCallback",
+      "addr": "0x00406257",
+      "unit": "src/game/combat/combat_drops.c"
+    },
+    {
+      "name": "CombatDrop_NoOp",
+      "addr": "0x004062F5",
+      "unit": "src/game/combat/combat_drops.c"
+    },
+    {
+      "name": "Player_CreateCompanionActor",
+      "addr": "0x004062FA",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_LoadAnmAssetCached",
+      "addr": "0x00406652",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_ReleaseAnmAssetCached",
+      "addr": "0x004068EE",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_LoadSfxCached",
+      "addr": "0x00406985",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_AnimLoadTextureCallback",
+      "addr": "0x00406B3A",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_ResolveBoneAnchors",
+      "addr": "0x00406B6B",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_SocketOffsetMoveCallback",
+      "addr": "0x00406F41",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_SocketOffsetDestroyCallback",
+      "addr": "0x00406F91",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_SocketFrameClearCallback",
+      "addr": "0x00406FCE",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_ApplyFrameTextureCallback",
+      "addr": "0x00406FFC",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_ReleaseActorParts",
+      "addr": "0x0040712D",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_ReleaseSfxCached",
+      "addr": "0x00407303",
+      "unit": "src/game/player/player_anim.c"
+    },
+    {
+      "name": "Player_UpdateControlsAndActions",
+      "addr": "0x004073B2",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_CastEquippedMagic",
+      "addr": "0x004073C3",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_HandleFieldMenuEvent",
+      "addr": "0x0040858D",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_ApplyClassStats",
+      "addr": "0x0040863B",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_InitNewCharacter",
+      "addr": "0x004089DF",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_FormatSaveStatusError",
+      "addr": "0x00408B21",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_ReloadBodyModel",
+      "addr": "0x00408DCF",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_LoadProfileDat",
+      "addr": "0x00408FCA",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_SaveProfileDat",
+      "addr": "0x00409098",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_AttachWeaponEffects",
+      "addr": "0x004091AE",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "Player_AllocateNpcActor",
+      "addr": "0x004091E4",
+      "unit": "src/game/player/player_magic.c"
+    },
+    {
+      "name": "D3drm_BppToDdbdFlag",
+      "addr": "0x004092A0",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetSceneBackgroundImageFile",
+      "addr": "0x00409342",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_WalkFrameHierarchy",
+      "addr": "0x004093BA",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateFrame",
+      "addr": "0x0040955E",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_DetachAndReleaseFrame",
+      "addr": "0x004095C7",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_ResetCameraAndViewport",
+      "addr": "0x00409660",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_ReleaseCameraFrame",
+      "addr": "0x0040978E",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_AddFrameLight",
+      "addr": "0x004097A9",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateAnimationSet",
+      "addr": "0x0040983A",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateMaterialWhite",
+      "addr": "0x0040985D",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateMeshBuilder",
+      "addr": "0x004098BA",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateFace",
+      "addr": "0x004098DD",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateUserVisual",
+      "addr": "0x00409900",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_CreateShadowVisual",
+      "addr": "0x0040992B",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetRenderQuality",
+      "addr": "0x0040996E",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetTextureQuality",
+      "addr": "0x0040999D",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetDitherEnable",
+      "addr": "0x004099CC",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetFramePosition",
+      "addr": "0x004099FB",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_GetFramePosition",
+      "addr": "0x00409A36",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetFrameOrientation",
+      "addr": "0x00409A66",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_GetFrameOrientation",
+      "addr": "0x00409AAD",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetFrameVelocity",
+      "addr": "0x00409AE1",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_GetFrameVelocity",
+      "addr": "0x00409B20",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetFrameRotation",
+      "addr": "0x00409B54",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_GetFrameRotation",
+      "addr": "0x00409B93",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_LookAtFrame",
+      "addr": "0x00409BC7",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetSceneLightRGB",
+      "addr": "0x00409BFC",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_LoadCachedTexture",
+      "addr": "0x00409D08",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_TextureDestroyCallback",
+      "addr": "0x00409F83",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_LoadFrameHierarchy",
+      "addr": "0x0040A0C3",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_LoadTextureCallback",
+      "addr": "0x0040A1BC",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetMeshBuilderPerspectiveCallback",
+      "addr": "0x0040A263",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_LoadMeshBuilderFile",
+      "addr": "0x0040A2B3",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_LoadAnimationSetFile",
+      "addr": "0x0040A3E2",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetSceneBackgroundRGB",
+      "addr": "0x0040A49C",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "D3drm_SetSceneBackgroundColor",
+      "addr": "0x0040A4CA",
+      "unit": "src/game/render/d3drm_scene.c"
+    },
+    {
+      "name": "Render_RenderFrameAndPresent",
+      "addr": "0x0040A4F0",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_ForceUpdateViewportRect",
+      "addr": "0x0040A615",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_SwitchDisplayMode",
+      "addr": "0x0040A741",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_UpdateSupportedModeFlags",
+      "addr": "0x0040A8F0",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_ReleaseDeviceResources",
+      "addr": "0x0040A94D",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_EnterFullscreenMode",
+      "addr": "0x0040AAA0",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_CreatePrimaryAndBackBuffers",
+      "addr": "0x0040AD60",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_CreateZBufferSurface",
+      "addr": "0x0040AF92",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_CreateD3D2DeviceAndEnumFormats",
+      "addr": "0x0040B0B2",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_EnumTextureFormatsCallback",
+      "addr": "0x0040B16A",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_ValidateDeviceNoOp",
+      "addr": "0x0040B267",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_ConfigureD3DRMDeviceState",
+      "addr": "0x0040B271",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_AdjustWindowedBounds",
+      "addr": "0x0040B503",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_SwitchD3DDriver",
+      "addr": "0x0040B7AF",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_InitializeDirect3DRM",
+      "addr": "0x0040B8A8",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_CreateDirectDrawPrimary",
+      "addr": "0x0040BF8F",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_EnumDisplayModesCallback",
+      "addr": "0x0040C13B",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_EnumD3DDevicesCallback",
+      "addr": "0x0040C19D",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_ShutdownDirect3DRM",
+      "addr": "0x0040C2DD",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Render_GetRefCountAndRelease",
+      "addr": "0x0040C420",
+      "unit": "src/game/render/ddraw_device.c"
+    },
+    {
+      "name": "Gfx_ClearSurfaceRect",
+      "addr": "0x0040C446",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_ClearSurfaceDirectLock",
+      "addr": "0x0040C549",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_BltSurfaceRegion",
+      "addr": "0x0040C59F",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_ClipSurfaceBltRect",
+      "addr": "0x0040C71D",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_PresentHelperBackBuffer",
+      "addr": "0x0040C83F",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_FlipToGdiSurfaceIfFullscreen",
+      "addr": "0x0040C8FB",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_SetSurfaceSrcColorKey",
+      "addr": "0x0040C934",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_ConvertRgbToSurfaceColor",
+      "addr": "0x0040C962",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_CreateOffscreenSurface",
+      "addr": "0x0040C9D2",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_LoadBitmapResOrFile",
+      "addr": "0x0040CA34",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_CopyBitmapToSurface",
+      "addr": "0x0040CAB8",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_CreateSurfaceFromBitmap",
+      "addr": "0x0040CC45",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_SetHelperClipperWindow",
+      "addr": "0x0040CCF8",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_EnumHelperDisplayModes",
+      "addr": "0x0040CD37",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_AttachHelperToRenderCtx",
+      "addr": "0x0040CD60",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Render_CreateOffscreenSurface",
+      "addr": "0x0040CDAC",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Gfx_ReleaseHelperDirectDraw",
+      "addr": "0x0040D089",
+      "unit": "src/game/render/ddraw_surface.c"
+    },
+    {
+      "name": "Input_LookupHresultText",
+      "addr": "0x0040D0C0",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_FormatLogLine",
+      "addr": "0x0040D105",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_PollKeyboard",
+      "addr": "0x0040D140",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_PollAllJoysticks",
+      "addr": "0x0040D203",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_GetJoystickCount",
+      "addr": "0x0040D313",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_GetJoystickCaps",
+      "addr": "0x0040D35C",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_GetJoystickStatePtr",
+      "addr": "0x0040D399",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_SetJoystickAxisRange",
+      "addr": "0x0040D3D6",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_SetJoystickDeadzone",
+      "addr": "0x0040D474",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_AcquireAllDevices",
+      "addr": "0x0040D50D",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_InitializeDirectInput",
+      "addr": "0x0040D629",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_QueryJoystickCaps",
+      "addr": "0x0040D8F7",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_EnumEffectsNoOp",
+      "addr": "0x0040DB3B",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_FormatJoystickAxes",
+      "addr": "0x0040DB47",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_ShutdownDirectInput",
+      "addr": "0x0040DD36",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Input_IsEqualGuid",
+      "addr": "0x0040DE60",
+      "unit": "src/game/input/dinput_joy.c"
+    },
+    {
+      "name": "Audio_GetBufferStatus",
+      "addr": "0x0040DE80",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_PlaySoundBuffer",
+      "addr": "0x0040DE9B",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_StartPollTimer",
+      "addr": "0x0040DEDE",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_StopPollTimer",
+      "addr": "0x0040E0D3",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_GetBufferPositions",
+      "addr": "0x0040E190",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_CreateSoundBufferFromPcm",
+      "addr": "0x0040E1D0",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_ReadWavHeaderAndPcm",
+      "addr": "0x0040E2E0",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_LoadWavSoundBuffer",
+      "addr": "0x0040E41E",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_DuplicateSoundBuffer",
+      "addr": "0x0040E4E8",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_Query3DListener",
+      "addr": "0x0040E519",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_Update3DBufferFromFrame",
+      "addr": "0x0040E549",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_Update3DListenerFromFrame",
+      "addr": "0x0040E603",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_InitializeDirectSound",
+      "addr": "0x0040E697",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_CreateSoundDevice",
+      "addr": "0x0040E943",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Audio_ShutdownDirectSound",
+      "addr": "0x0040E9C9",
+      "unit": "src/game/audio/dsound_sfx.c"
+    },
+    {
+      "name": "Ui_DrawShadowedGdiText",
+      "addr": "0x0040EA20",
+      "unit": "src/game/ui/gdi_text.c"
+    },
+    {
+      "name": "DungeonMesh_CellIndex",
+      "addr": "0x0040EE3F",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_CanExpandRoomSide",
+      "addr": "0x0040EE55",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_MeasureSideExpansion",
+      "addr": "0x0040F02F",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_RotateDirection",
+      "addr": "0x0040F1F4",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_CarveRoomCells",
+      "addr": "0x0040F223",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_PickExpandDirection",
+      "addr": "0x0040F828",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_GenerateMazeRooms",
+      "addr": "0x0040F972",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_BuildFloorLayout",
+      "addr": "0x004102E9",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_FreeLayoutCells",
+      "addr": "0x00410E49",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_BuildWallBlock",
+      "addr": "0x00410E96",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_SpawnGroundDrop",
+      "addr": "0x0041161E",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_DropTextureCallback",
+      "addr": "0x004118F3",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_FindNearestGroundDrop",
+      "addr": "0x00411976",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonMesh_RemoveGroundDrop",
+      "addr": "0x00411A9F",
+      "unit": "src/game/dungeon/dungeon_mesh.c"
+    },
+    {
+      "name": "DungeonProps_PopulateRoomObjects",
+      "addr": "0x00411AE1",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_AddFloorOrCeilingQuad",
+      "addr": "0x004122BF",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_PlanFloorMonsters",
+      "addr": "0x00412622",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_CreateCachedActor",
+      "addr": "0x00412BEB",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_UpdateActiveRoomMonsters",
+      "addr": "0x00412C1E",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_CountLivingMonsters",
+      "addr": "0x004134A8",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_SetMonsterTransform",
+      "addr": "0x004134F3",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_GetMonsterTransform",
+      "addr": "0x004136E1",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_LoadFloorMonstersAndLoot",
+      "addr": "0x0041377F",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "DungeonProps_SpawnBossEncounter",
+      "addr": "0x00414030",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "Dungeon_ClearFloorProps",
+      "addr": "0x00414283",
+      "unit": "src/game/dungeon/dungeon_props.c"
+    },
+    {
+      "name": "Dungeon_LoadFloorModels",
+      "addr": "0x004145E8",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "DungeonLoad_FindRoomAtCell",
+      "addr": "0x004164D4",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_FormatFloorDataPaths",
+      "addr": "0x00416584",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_LoadIndexAndStructure",
+      "addr": "0x004166DB",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_SetupFloorLighting",
+      "addr": "0x0041684B",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "DungeonLoad_RegisterDynamicCollider",
+      "addr": "0x00416DA3",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "DungeonLoad_UpdateColliderFrame",
+      "addr": "0x00416EAE",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "DungeonLoad_UnregisterDynamicCollider",
+      "addr": "0x00416EC2",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_CheckWallCollision",
+      "addr": "0x00416F2A",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_SetupFloorFogAndLight",
+      "addr": "0x004177E5",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_LoadStage",
+      "addr": "0x004181B8",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_GetStageFloorIndex",
+      "addr": "0x00418A35",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_ResolveCameraCollision",
+      "addr": "0x00418AB8",
+      "unit": "src/game/dungeon/dungeon_loader.c"
+    },
+    {
+      "name": "Dungeon_SetupStageProps",
+      "addr": "0x00418B3C",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "DungeonStage_IsPropEnabled",
+      "addr": "0x0041A9BE",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "DungeonStage_TestPointInPropBounds",
+      "addr": "0x0041A9D8",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "Dungeon_ClearStageActors",
+      "addr": "0x0041B445",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "Dungeon_CleanupCachedFloorFiles",
+      "addr": "0x0041B4F8",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "DungeonStage_BuildExeRelativePath",
+      "addr": "0x0041B793",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "Dungeon_ResetStageProgress",
+      "addr": "0x0041B830",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "Dungeon_FreeFloorData",
+      "addr": "0x0041B916",
+      "unit": "src/game/dungeon/dungeon_stage.c"
+    },
+    {
+      "name": "Actor_LoadVillageState",
+      "addr": "0x0041B947",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_WriteAutomapQuadVerts",
+      "addr": "0x0041BD37",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_CalcAutomapAlpha",
+      "addr": "0x0041C5EC",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_ProjectAutomapQuad",
+      "addr": "0x0041C639",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_RebuildAutomapGeometry",
+      "addr": "0x0041C9E6",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_DrawAutomapMarker",
+      "addr": "0x0041DA41",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_GetMapGridHeight",
+      "addr": "0x0041DC5E",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "Actor_SubmitScreenQuadStrip",
+      "addr": "0x0041DC70",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_RenderD3dPrimitives",
+      "addr": "0x0041DC99",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_CreateBlendMaterial",
+      "addr": "0x0041E3C0",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "Actor_BlendColorChannels",
+      "addr": "0x0041E4CA",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "Actor_SubmitParticleBillboard",
+      "addr": "0x0041E619",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_MeasureBillboardScreenRadius",
+      "addr": "0x0041EB6A",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_CreateParticleBillboard",
+      "addr": "0x0041EBF7",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_ParticleBillboardVisualCb",
+      "addr": "0x0041ED05",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_ParticleBillboardDestroyCb",
+      "addr": "0x0041ED2D",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_SpawnTrailRibbonSegment",
+      "addr": "0x0041ED3C",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_TrailRibbonVisualCb",
+      "addr": "0x0041EF7D",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_TrailRibbonBoneDestroyCb",
+      "addr": "0x0041F6F7",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "ActorAi_TrailRibbonFrameDestroyCb",
+      "addr": "0x0041F726",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "Actor_SpawnParticleBurst",
+      "addr": "0x0041F762",
+      "unit": "src/game/actors/actor_ai.c"
+    },
+    {
+      "name": "SpellFx_ParticleBurstVisualCb",
+      "addr": "0x0041FF0A",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_ParticleBurstMoveCb",
+      "addr": "0x0041FF84",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_ParticleBurstDestroyCb",
+      "addr": "0x0042045C",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_CreateActorShadowVisual",
+      "addr": "0x0042046B",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_ActorShadowVisualCb",
+      "addr": "0x0042054C",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_RenderProjectedDisc",
+      "addr": "0x0042064A",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_ActorShadowMoveCb",
+      "addr": "0x004207F0",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_SpawnParticleEmitter",
+      "addr": "0x00420817",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ParticleEmitterVisualCb",
+      "addr": "0x00420CB2",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ParticleEmitterMoveCb",
+      "addr": "0x00420D0E",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ParticleEmitterParentDestroyCb",
+      "addr": "0x00421031",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ParticleEmitterSelfDestroyCb",
+      "addr": "0x00421066",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_AttachRibbonTrail",
+      "addr": "0x004210AB",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_RibbonTrailVisualCb",
+      "addr": "0x004213E9",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_ClipBeamSegmentNearZ",
+      "addr": "0x00421B4C",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_RibbonTrailMoveCb",
+      "addr": "0x00421CD1",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_RibbonTrailDestroyCb",
+      "addr": "0x00421D97",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_SpawnShockwaveRing",
+      "addr": "0x00421DA6",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ShockwaveRingVisualCb",
+      "addr": "0x0042209B",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ShockwaveRingMoveCb",
+      "addr": "0x004224D8",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ShockwaveRingDestroyCb",
+      "addr": "0x0042254E",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_SpawnBarrierAura",
+      "addr": "0x0042255D",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_BarrierAuraVisualCb",
+      "addr": "0x00422868",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_BarrierAuraMoveCb",
+      "addr": "0x00422E5E",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_BarrierAuraSelfDestroyCb",
+      "addr": "0x00423126",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_BarrierAuraParentDestroyCb",
+      "addr": "0x0042316B",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_SpawnOrUpdateProjectile",
+      "addr": "0x004231A0",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ProjectileBurstVisualCb",
+      "addr": "0x0042365D",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ProjectileBurstMoveCb",
+      "addr": "0x004236D7",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_ProjectileBurstDestroyCb",
+      "addr": "0x004239C1",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "Fx_DrawGradientBar",
+      "addr": "0x004239D0",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_SpawnRadialBurst",
+      "addr": "0x00423C45",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_RadialBurstParentMoveCb",
+      "addr": "0x00424178",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_RadialBurstDestroyCb",
+      "addr": "0x004241DD",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_SpawnRadialShard",
+      "addr": "0x004241EC",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_RadialShardVisualCb",
+      "addr": "0x004244B9",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_RadialShardMoveCb",
+      "addr": "0x0042465E",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_CalcVec3Midpoint",
+      "addr": "0x004246A4",
+      "unit": "src/game/actors/spell_emitters.c"
+    },
+    {
+      "name": "SpellFx_AttachWeaponAura",
+      "addr": "0x004246F1",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_WeaponAuraVisualCb",
+      "addr": "0x0042490A",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_WeaponAuraMoveCb",
+      "addr": "0x00424963",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_AttachSocketEffect",
+      "addr": "0x00424AF0",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_SocketEffectVisualCb",
+      "addr": "0x00424D80",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_SocketEffectMoveCb",
+      "addr": "0x00424DE0",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_SocketEffectDestroyCb",
+      "addr": "0x00424E1E",
+      "unit": "src/game/actors/spell_auras.c"
+    },
+    {
+      "name": "SpellFx_ShutdownSpriteTextures",
+      "addr": "0x00424E2D",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_ReleaseSpriteTextureHolders",
+      "addr": "0x00424E37",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "SpellFx_DrawSpriteQuad",
+      "addr": "0x00424E4F",
+      "unit": "src/game/actors/spell_effects.c"
+    },
+    {
+      "name": "NpcEvent_TransformWorldToScreen",
+      "addr": "0x004264EF",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_BuildSpriteVertex",
+      "addr": "0x00426579",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "Npc_LoadPortraitSurface",
+      "addr": "0x00426607",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_BillboardMoveCallback",
+      "addr": "0x004269BA",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_BillboardParentDestroyCb",
+      "addr": "0x00426CA4",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_BillboardSelfDestroyCb",
+      "addr": "0x00426CEB",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_ClearQuadHelper",
+      "addr": "0x00426D70",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_RepeatCallback",
+      "addr": "0x00426DB0",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_GetD3dTextureHandle",
+      "addr": "0x00426DE0",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_UpdateBossMonsterAi",
+      "addr": "0x00426E00",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "NpcEvent_SelectMonsterAiAction",
+      "addr": "0x00427602",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "Npc_UpdateDungeonMonsterAi",
+      "addr": "0x004279B8",
+      "unit": "src/game/actors/npc_dialogue.c"
+    },
+    {
+      "name": "Item_BuildDisplayName",
+      "addr": "0x00428690",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_GenerateDrop",
+      "addr": "0x00428A98",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_ComputeEffectiveStats",
+      "addr": "0x00428D25",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_FindDefByName",
+      "addr": "0x00428ED6",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_GetDisplayLabel",
+      "addr": "0x00428F36",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_GiveToPlayer",
+      "addr": "0x00428FB3",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_ApplyConsumableEffect",
+      "addr": "0x00429068",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_OpenUseItemMenu",
+      "addr": "0x00429673",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_CanEquipItem",
+      "addr": "0x0042979D",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_LoadItemDat",
+      "addr": "0x004298A0",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_AttachEquipmentVisual",
+      "addr": "0x00429900",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_WeaponFrameResetCallback",
+      "addr": "0x00429CC6",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_WeaponLoadTextureCallback",
+      "addr": "0x00429D0C",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_BindWeaponEdgeHiltFrameCallback",
+      "addr": "0x00429D35",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_BindShieldFrameCallback",
+      "addr": "0x00429E5B",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_DetachEquipmentVisual",
+      "addr": "0x00429ED2",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_HasWeaponEquipped",
+      "addr": "0x00429F0C",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Item_OpenInventoryMenu",
+      "addr": "0x00429F7B",
+      "unit": "src/game/gameplay/item_system.c"
+    },
+    {
+      "name": "Equip_RenderInventoryMenu",
+      "addr": "0x00429FFA",
+      "unit": "src/game/gameplay/equip_menu.c"
+    },
+    {
+      "name": "Equip_HandleMainMenuEvent",
+      "addr": "0x0042B6B6",
+      "unit": "src/game/gameplay/equip_menu.c"
+    },
+    {
+      "name": "Equip_BuildItemTraitText",
+      "addr": "0x0042BB1D",
+      "unit": "src/game/gameplay/equip_menu.c"
+    },
+    {
+      "name": "Equip_HandleSlotSelectEvent",
+      "addr": "0x0042C058",
+      "unit": "src/game/gameplay/equip_menu.c"
+    },
+    {
+      "name": "Shop_GenerateMerchantStock",
+      "addr": "0x0042C28C",
+      "unit": "src/game/gameplay/equip_menu.c"
+    },
+    {
+      "name": "Shop_OpenUseItemSelectMenu",
+      "addr": "0x0042C720",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_RenderMerchantMenu",
+      "addr": "0x0042CA60",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_UseItemSelectEvent",
+      "addr": "0x0042D99A",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_OpenDropItemSelectMenu",
+      "addr": "0x0042D9E8",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_DropItemSelectEvent",
+      "addr": "0x0042DCE8",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_DropConfirmEvent",
+      "addr": "0x0042DDE4",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_TryInteractWithMerchantNpc",
+      "addr": "0x0042DEAA",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_OpenMerchantMainMenu",
+      "addr": "0x0042E068",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_HandleBuySellMenu",
+      "addr": "0x0042E13E",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_SellItemListEvent",
+      "addr": "0x0042E7A6",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_SellConfirmEvent",
+      "addr": "0x0042E948",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_BuyItemListEvent",
+      "addr": "0x0042EA5E",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_BuyConfirmEvent",
+      "addr": "0x0042EBC8",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_IdentifyItemListEvent",
+      "addr": "0x0042EC9F",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Shop_IdentifyConfirmEvent",
+      "addr": "0x0042EE58",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_OpenClassChangePrompt",
+      "addr": "0x0042EF43",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_ClassChangeSelectEvent",
+      "addr": "0x0042F02F",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_ClassChangeConfirmEvent",
+      "addr": "0x0042F1C0",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_ApplyProfessionChange",
+      "addr": "0x0042F37B",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_LovePotionConfirmEvent",
+      "addr": "0x0042F50D",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_OpenDungeonEntryPrompt",
+      "addr": "0x0042F581",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Town_DungeonEntrySelectEvent",
+      "addr": "0x0042F6D5",
+      "unit": "src/game/gameplay/shop_town.c"
+    },
+    {
+      "name": "Hud_ReleaseBackdropSurface",
+      "addr": "0x0042F7A0",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ReloadBackdropSurfaceNamed",
+      "addr": "0x0042F890",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ReloadBackdropSurface",
+      "addr": "0x0042F8F8",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ShadowVisualCallback",
+      "addr": "0x0042F925",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_DrawPanoramaBackdrop",
+      "addr": "0x0042F974",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ResetSceneSkyAndSprites",
+      "addr": "0x0042FBCE",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_CreateFloorGridMesh",
+      "addr": "0x0042FCD8",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_DestroyFloorGridVisualCallback",
+      "addr": "0x0043006C",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_CreateQuadMeshVisual",
+      "addr": "0x0043016D",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_CreateBillboardSprite",
+      "addr": "0x0043052F",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_BillboardSpriteRenderCallback",
+      "addr": "0x0043075F",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_DestroyBillboardSpriteCallback",
+      "addr": "0x00430840",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_CreatePointLightOnFrame",
+      "addr": "0x00430881",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_SpawnProjectileFx",
+      "addr": "0x00430930",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileMoveCallback",
+      "addr": "0x004312BF",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileRenderCallback",
+      "addr": "0x00431309",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileTickCallback",
+      "addr": "0x004314BA",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileTargetDestroyCallback",
+      "addr": "0x00431E99",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileDestroyCallback",
+      "addr": "0x00431EC8",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileImpactCallback",
+      "addr": "0x00431F48",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ProjectileCollisionMoveCallback",
+      "addr": "0x00431FF4",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_CreateTrailBeamVisual",
+      "addr": "0x00432091",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_TrailBeamMoveCallback",
+      "addr": "0x004321DB",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_DestroyTrailBeamCallback",
+      "addr": "0x00432355",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "Hud_ShowToastMessage",
+      "addr": "0x00432370",
+      "unit": "src/game/ui/hud_panels.c"
+    },
+    {
+      "name": "App_ConsumeCheatCode",
+      "addr": "0x0043264A",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_SetMovieProgress",
+      "addr": "0x00432696",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_GetMovieProgress",
+      "addr": "0x004326BF",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_StopMovieOverlay",
+      "addr": "0x004326CA",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_StartMovieOverlay",
+      "addr": "0x004326EF",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_UpdateMovieOverlay",
+      "addr": "0x00432755",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_PreRenderBackdropAndMovie",
+      "addr": "0x004328B3",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_QueueSfxPlayback",
+      "addr": "0x0043290F",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_WinMain",
+      "addr": "0x0043294B",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_DrawDebugFpsOverlay",
+      "addr": "0x004335F0",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_ApplyWindowModeStyle",
+      "addr": "0x004337CB",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_CreateMainWindow",
+      "addr": "0x00433834",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_MainWndProc",
+      "addr": "0x00433A2B",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_RecreateOffscreenWorkSurface",
+      "addr": "0x004340CA",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_ApplyEaxEnvironment",
+      "addr": "0x0043411D",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_UpdateAudioListener",
+      "addr": "0x004342D3",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_OnRenderShutdownCallback",
+      "addr": "0x004345B0",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "App_ScaleColorAlpha",
+      "addr": "0x004345C0",
+      "unit": "src/game/app/win_main.c"
+    },
+    {
+      "name": "GameUi_DrawShadedPanelRect",
+      "addr": "0x004346A7",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_Push",
+      "addr": "0x00435087",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_UpdateAndDrawAll",
+      "addr": "0x00435228",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_UpdateTop",
+      "addr": "0x00435290",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_DrawBox",
+      "addr": "0x004359C3",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_GetDepth",
+      "addr": "0x004360FE",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_CloseAll",
+      "addr": "0x00436108",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_OpenRenderOptions",
+      "addr": "0x0043619D",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_RenderOptionsEvent",
+      "addr": "0x0043621C",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_RenderOptionsDraw",
+      "addr": "0x004363BC",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_OpenQuitConfirm",
+      "addr": "0x00436A1F",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_QuitConfirmEvent",
+      "addr": "0x00436AF0",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_OpenRestoreMenu",
+      "addr": "0x00436B72",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_RestoreWaitDraw",
+      "addr": "0x00436C15",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_RestoreMenuEvent",
+      "addr": "0x00436C2F",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_OpenTitleMenu",
+      "addr": "0x00436D6B",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "GameMenu_TitleScreenRender",
+      "addr": "0x00436E19",
+      "unit": "src/game/core/game_loop.c"
+    },
+    {
+      "name": "Title_MainMenuEvent",
+      "addr": "0x00436E93",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_OpenProfessionMenu",
+      "addr": "0x00437128",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_DrawProfessionMenu",
+      "addr": "0x004371C5",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_OpenGenderMenu",
+      "addr": "0x004373B5",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_DrawGenderMenu",
+      "addr": "0x00437457",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_OpenNameEntryMenu",
+      "addr": "0x00437656",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_NameEntryEvent",
+      "addr": "0x00437709",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "CharCreate_DrawNameEntryMenu",
+      "addr": "0x004377F1",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpenOverwriteConfirmMenu",
+      "addr": "0x004379F9",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OverwriteConfirmEvent",
+      "addr": "0x00437A97",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpenLoadConfirmMenu",
+      "addr": "0x00437EDE",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_LoadConfirmEvent",
+      "addr": "0x00437F8F",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_CreditsMovieTickCallback",
+      "addr": "0x00438003",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpenCreditsSequence",
+      "addr": "0x004380D5",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_DrawCreditsRoll",
+      "addr": "0x00438151",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_DrawCopyrightScreen",
+      "addr": "0x0043849F",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpenNewGameSequence",
+      "addr": "0x0043873B",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_UpdateOpeningCutscene",
+      "addr": "0x004387BC",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpeningCutsceneEvent",
+      "addr": "0x00438E9C",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpenGameOverSequence",
+      "addr": "0x00438F3B",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_UpdateGameOverSequence",
+      "addr": "0x00438FB7",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_GameOverEvent",
+      "addr": "0x00439179",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_OpenBossDialogSequence",
+      "addr": "0x00439262",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Title_BossDialogRenderStub",
+      "addr": "0x00439383",
+      "unit": "src/game/ui/title_char_create.c"
+    },
+    {
+      "name": "Story_DialogSequenceEvent",
+      "addr": "0x004393A1",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_StartEndingCutscene",
+      "addr": "0x004395D5",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_CutsceneAllowSkipRender",
+      "addr": "0x0043965B",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_EndingCutsceneEvent",
+      "addr": "0x00439665",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_ApplyEndingCameraPreset",
+      "addr": "0x00439894",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_EndingMovieTick",
+      "addr": "0x004399EE",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_StartGardenCutscene",
+      "addr": "0x0043A360",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_GardenRender",
+      "addr": "0x0043A41F",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_GardenCutsceneEvent",
+      "addr": "0x0043A437",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_GardenMovieTick",
+      "addr": "0x0043A63C",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_ApplyGardenCameraPreset",
+      "addr": "0x0043AB68",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_StartPuppyCutscene",
+      "addr": "0x0043AD40",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_PuppyCutsceneRender",
+      "addr": "0x0043ADC1",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_PuppyCutsceneEvent",
+      "addr": "0x0043B135",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_StartTowerCutscene",
+      "addr": "0x0043B1D4",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_TowerCutsceneRender",
+      "addr": "0x0043B255",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_TowerCutsceneEvent",
+      "addr": "0x0043B58B",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_StartFinalBossIntro",
+      "addr": "0x0043B620",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_FinalBossIntroRender",
+      "addr": "0x0043B69C",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Story_FinalBossIntroEvent",
+      "addr": "0x0043B7F8",
+      "unit": "src/game/core/story_events.c"
+    },
+    {
+      "name": "Video_OpenAviStream",
+      "addr": "0x0043B8A0",
+      "unit": "src/game/video/avi_player.c"
+    },
+    {
+      "name": "Video_DrawAviFrame",
+      "addr": "0x0043BAB2",
+      "unit": "src/game/video/avi_player.c"
+    },
+    {
+      "name": "Video_CloseAviStream",
+      "addr": "0x0043BB69",
+      "unit": "src/game/video/avi_player.c"
+    },
+    {
+      "name": "Audio_CdAudioWndProc",
+      "addr": "0x0043BBF0",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_SendMciCommand",
+      "addr": "0x0043C0F8",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_QueryCdTrackLengths",
+      "addr": "0x0043C13D",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_StopCdDevice",
+      "addr": "0x0043C2DA",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_BgmThreadProc",
+      "addr": "0x0043C37A",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_BgmWindowProc",
+      "addr": "0x0043C7B1",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_CreateBgmWindow",
+      "addr": "0x0043CA5F",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_DestroyBgmWindow",
+      "addr": "0x0043CB4F",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_PlayBgm",
+      "addr": "0x0043CBB1",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_StopBgm",
+      "addr": "0x0043CC30",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_SetBgmPause",
+      "addr": "0x0043CC55",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_SetBgmVolume",
+      "addr": "0x0043CC7D",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_FadeBgmVolumeNoOp",
+      "addr": "0x0043CCA5",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_IsBgmFading",
+      "addr": "0x0043CCAA",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_GetBgmElapsedMs",
+      "addr": "0x0043CCBB",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_IsBgmReady",
+      "addr": "0x0043CCE2",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_IsBgmPlaying",
+      "addr": "0x0043CCEC",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Audio_IsBgmLooping",
+      "addr": "0x0043CCF6",
+      "unit": "src/game/audio/bgm_player.c"
+    },
+    {
+      "name": "Setup_WaitDialogProc",
+      "addr": "0x0043CD00",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_MainSheetProc",
+      "addr": "0x0043CF19",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_PopulateDisplayModes",
+      "addr": "0x0043D8DB",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_EnumDisplayModeCallback",
+      "addr": "0x0043DD13",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_MatchDisplayDeviceCallback",
+      "addr": "0x0043DD9D",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_GraphicsTabProc",
+      "addr": "0x0043DE78",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_RefreshGraphicsControls",
+      "addr": "0x0043E20B",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_AudioTabProc",
+      "addr": "0x0043E52E",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_MatchSoundDeviceCallback",
+      "addr": "0x0043F461",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_ApplyTestBufferEax",
+      "addr": "0x0043F4DA",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_OpenPropertySheet",
+      "addr": "0x0043F547",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_CaptureJoyButtonProc",
+      "addr": "0x0043F9AD",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_PopulateJoyButtons",
+      "addr": "0x0043FADB",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_EnumJoyButtonCallback",
+      "addr": "0x0043FCA5",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_SummaryTabProc",
+      "addr": "0x0043FCFB",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_EnumDisplayDriverCallback",
+      "addr": "0x0043FF46",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_EnumD3dDeviceCallback",
+      "addr": "0x00440159",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_EnumSoundDriverCallback",
+      "addr": "0x00440216",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Setup_EnumJoystickDeviceCallback",
+      "addr": "0x004402A7",
+      "unit": "src/game/app/setup_dialog.c"
+    },
+    {
+      "name": "Dib_ParseAlphaHeader",
+      "addr": "0x004403F0",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_FindTextureFormat",
+      "addr": "0x004404F5",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_LoadBitmapResource",
+      "addr": "0x00440598",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_CreatePaletteFromBitmap",
+      "addr": "0x004408D4",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_GetDirectDrawFromDevice",
+      "addr": "0x004409C1",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_LoadAlphaBitmapResource",
+      "addr": "0x00440A3F",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_SetTextureColorKey",
+      "addr": "0x00440EB2",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_CopyBitmapToHolder",
+      "addr": "0x00440EF7",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_CopyBitmapToMipSurface",
+      "addr": "0x00440F9D",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_UploadTextureHolder",
+      "addr": "0x0044103B",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_ReleaseTextureHolder",
+      "addr": "0x004410F7",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_CreateBillboardQuad",
+      "addr": "0x00441180",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Dib_OrientBillboardToCamera",
+      "addr": "0x00441688",
+      "unit": "src/game/render/dib_alpha.c"
+    },
+    {
+      "name": "Town_LoadSceneAndNpcs",
+      "addr": "0x004416FD",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_LoadTextureCallback",
+      "addr": "0x004429A6",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_InitVillageScene",
+      "addr": "0x00442A17",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_UpdateInteriorAndCollision",
+      "addr": "0x00442CAD",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_InteractWithInteriorNpc",
+      "addr": "0x00443B53",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_CheckWorldBoundsCollision",
+      "addr": "0x0044444E",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_ClipCameraRayAgainstBuildings",
+      "addr": "0x004445DC",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_CleanupScene",
+      "addr": "0x00444C5E",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Town_GetActiveBuildingZone",
+      "addr": "0x00444EF2",
+      "unit": "src/game/town/town_scene.c"
+    },
+    {
+      "name": "Vfs_LoadPackedAsset",
+      "addr": "0x00444F30",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Vfs_ExtractPackedAsset",
+      "addr": "0x004451D0",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Vfs_WriteRawFile",
+      "addr": "0x0044538B",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Util_NextRandomRange",
+      "addr": "0x004453FE",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Config_ReadRegistryValue",
+      "addr": "0x00445430",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Config_ReadRegistryDword",
+      "addr": "0x00445519",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Config_WriteRegistryValue",
+      "addr": "0x00445540",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Config_WriteRegistryDword",
+      "addr": "0x00445693",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Gdi_CreateFontSized",
+      "addr": "0x004456B0",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Audio_FindMusicDrivePath",
+      "addr": "0x004456C7",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Audio_FormatBgmTrackPath",
+      "addr": "0x00445880",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Audio_PlayBgmTrackDefault",
+      "addr": "0x004458D6",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Vfs_FormatAssetPath",
+      "addr": "0x004458ED",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "Vfs_BuildExeRelativePath",
+      "addr": "0x00445919",
+      "unit": "src/game/vfs/pak_loader.c"
+    },
+    {
+      "name": "DungeonMap_PointNearSegment2D",
+      "addr": "0x004459C0",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "DungeonMap_CheckFrameCollision",
+      "addr": "0x00445AD6",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "DungeonMap_CheckDoorTileTrigger",
+      "addr": "0x004467D9",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "DungeonMap_InitColliderBinding",
+      "addr": "0x0044697B",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "DungeonMap_ClipMovementRay",
+      "addr": "0x004469D4",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "DungeonMap_BuildSectorGeometry",
+      "addr": "0x00446F75",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "Math_AppendBasename",
+      "addr": "0x00448E75",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "Math_CheckBoxIntersection",
+      "addr": "0x00448EF8",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "DungeonMap_SyncActiveSectorVisibility",
+      "addr": "0x00449000",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    },
+    {
+      "name": "Math_PointInQuad2D",
+      "addr": "0x00449221",
+      "unit": "src/game/dungeon/dungeon_map.c"
+    }
+  ]
+}

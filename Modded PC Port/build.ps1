@@ -1,7 +1,7 @@
 $ErrorActionPreference = "Stop"
 
 $Root = $PSScriptRoot
-$Csc = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+$Csc = "<path/to/csc.exe>"
 if (-not (Test-Path -LiteralPath $Csc)) {
     throw "C# compiler not found at $Csc"
 }
