@@ -18,7 +18,7 @@
 
 ---
 
-> **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`Kiln Decomp/docs/GUIDE.md`)](Kiln%20Decomp/docs/GUIDE.md)** to jump straight to gameplay, combat, menu, audio, or save code.
+> **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`kiln_decomp/docs/GUIDE.md`)](kiln_decomp/docs/GUIDE.md)** to jump straight to gameplay, combat, menu, audio, or save code.
 
 ## Kiln Decomp Progress
 
@@ -28,20 +28,20 @@
 
 | Folder | Files | Purpose |
 |---|---:|---|
-| [`Kiln Decomp/src/game/actors/`](Kiln%20Decomp/src/game/actors/) | 5 | Actor allocation, movement weights, hit effects, and entity spawning |
-| [`Kiln Decomp/src/game/app/`](Kiln%20Decomp/src/game/app/) | 2 | Application entry point, windowing, and platform loop |
-| [`Kiln Decomp/src/game/audio/`](Kiln%20Decomp/src/game/audio/) | 2 | Sound banks, audio mixer channels, voice streams, and music playback |
-| [`Kiln Decomp/src/game/combat/`](Kiln%20Decomp/src/game/combat/) | 3 | Action timelines, hit detection, and combat prompt flow |
-| [`Kiln Decomp/src/game/core/`](Kiln%20Decomp/src/game/core/) | 3 | Core engine tasks, draw slots, overlays, and mesh submission |
-| [`Kiln Decomp/src/game/dungeon/`](Kiln%20Decomp/src/game/dungeon/) | 5 | Dungeon traversal, room state, and triggers |
-| [`Kiln Decomp/src/game/gameplay/`](Kiln%20Decomp/src/game/gameplay/) | 3 | Core gameplay loop, rules, and progression state |
-| [`Kiln Decomp/src/game/input/`](Kiln%20Decomp/src/game/input/) | 1 | Controller polling, pad remapping, and input state |
-| [`Kiln Decomp/src/game/player/`](Kiln%20Decomp/src/game/player/) | 2 | Player state machine, actions, and movement physics |
-| [`Kiln Decomp/src/game/render/`](Kiln%20Decomp/src/game/render/) | 4 | Scene rendering, particle emitters, lighting, and draw queues |
-| [`Kiln Decomp/src/game/town/`](Kiln%20Decomp/src/game/town/) | 1 | Town subsystem routines and state |
-| [`Kiln Decomp/src/game/ui/`](Kiln%20Decomp/src/game/ui/) | 3 | HUD elements, text rendering, and screen transitions |
-| [`Kiln Decomp/src/game/vfs/`](Kiln%20Decomp/src/game/vfs/) | 1 | Vfs subsystem routines and state |
-| [`Kiln Decomp/src/game/video/`](Kiln%20Decomp/src/game/video/) | 1 | Video subsystem routines and state |
+| [`kiln_decomp/src/game/actors/`](kiln_decomp/src/game/actors/) | 5 | Actor allocation, movement weights, hit effects, and entity spawning |
+| [`kiln_decomp/src/game/app/`](kiln_decomp/src/game/app/) | 2 | Application entry point, windowing, and platform loop |
+| [`kiln_decomp/src/game/audio/`](kiln_decomp/src/game/audio/) | 2 | Sound banks, audio mixer channels, voice streams, and music playback |
+| [`kiln_decomp/src/game/combat/`](kiln_decomp/src/game/combat/) | 3 | Action timelines, hit detection, and combat prompt flow |
+| [`kiln_decomp/src/game/core/`](kiln_decomp/src/game/core/) | 3 | Core engine tasks, draw slots, overlays, and mesh submission |
+| [`kiln_decomp/src/game/dungeon/`](kiln_decomp/src/game/dungeon/) | 5 | Dungeon traversal, room state, and triggers |
+| [`kiln_decomp/src/game/gameplay/`](kiln_decomp/src/game/gameplay/) | 3 | Core gameplay loop, rules, and progression state |
+| [`kiln_decomp/src/game/input/`](kiln_decomp/src/game/input/) | 1 | Controller polling, pad remapping, and input state |
+| [`kiln_decomp/src/game/player/`](kiln_decomp/src/game/player/) | 2 | Player state machine, actions, and movement physics |
+| [`kiln_decomp/src/game/render/`](kiln_decomp/src/game/render/) | 4 | Scene rendering, particle emitters, lighting, and draw queues |
+| [`kiln_decomp/src/game/town/`](kiln_decomp/src/game/town/) | 1 | Town subsystem routines and state |
+| [`kiln_decomp/src/game/ui/`](kiln_decomp/src/game/ui/) | 3 | HUD elements, text rendering, and screen transitions |
+| [`kiln_decomp/src/game/vfs/`](kiln_decomp/src/game/vfs/) | 1 | Vfs subsystem routines and state |
+| [`kiln_decomp/src/game/video/`](kiln_decomp/src/game/video/) | 1 | Video subsystem routines and state |
 
 ## Legal & Clean-Room Notice
 
