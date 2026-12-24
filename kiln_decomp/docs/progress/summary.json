@@ -4,7 +4,7 @@
  "platform": "pc",
  "mode": "semantic",
  "verify": "Semantic C99 + Clang Verify",
- "generated": "2026-12-13",
+ "generated": "2026-12-24",
  "measures": {
   "complete_code": 291722,
   "complete_code_percent": 100.0,
@@ -123,6 +123,7 @@
   "raw_float_constants": 0,
   "local_declarations": 0,
   "local_declarations_in_headers": 0,
+  "local_volatile": 0,
   "total_globals": 191,
   "named_globals": 191
  },
@@ -138,11 +139,32 @@
   "max_file_lines": 1203,
   "c_file_count": 36,
   "export_ready": true,
-  "export_dir": "<path/to/midgard-english-v1-0-decomp>",
+  "export_dir": "exports/midgard-english-v1-0-decomp",
   "hex_globals_sample": [],
   "shadow_calls": 0,
   "shadow_mismatches": 0,
   "shadow_verified": false
+ },
+ "standards": {
+  "version": "2026-12-24.1",
+  "refuse_total": 0,
+  "refuse_by_rule": {},
+  "flag_total": 1319,
+  "flag_by_rule": {
+   "todo_fields": 0,
+   "trace_only_overrides": 0,
+   "untagged_provenance": 883,
+   "local_volatile": 0,
+   "raw_case_labels": 289,
+   "plain_pointer_casts": 147,
+   "partial_files": 0
+  },
+  "exceptions_applied": 0,
+  "provenance": {
+   "tagged_symbols": 0,
+   "untagged_named_symbols": 883,
+   "by_source": {}
+  }
  },
  "units": [
   {

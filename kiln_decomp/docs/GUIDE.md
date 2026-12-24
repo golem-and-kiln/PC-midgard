@@ -4,9 +4,9 @@ A plain-English map of the **Midgard (English v1.0)** semantic C99 codebase for 
 
 ## Quick Stats
 
-- **Source Units:** `36` C99 files (`25,269` lines, `0` readability lint findings)
-- **Functions & Symbols:** `508` lifted functions / `692` named symbols
-- **Recovered Types:** `213` structs, `3,122` named fields, `191` named globals
+- 36 files totaling 25,269 lines of code
+- 508 functions with 692 symbols named
+- 213 structs, 3,122 fields, 191 globals
 
 ## Where to Find Things (`src/game/`)
 

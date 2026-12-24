@@ -14,5 +14,7 @@
   "libretroSystem": null,
   "libretroName": null,
   "wikipediaSlug": null,
-  "steamGridDbGameId": null
+  "steamGridDbGameId": null,
+  "isPlayable": false,
+  "isFinished": false
 }
